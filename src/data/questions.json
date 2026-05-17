@@ -1,0 +1,3487 @@
+[
+  {
+    "pregunta": "Algo que llevas cuando vas a la playa",
+    "respuestas": [
+      { "texto": "Toalla", "puntos": 35 },
+      { "texto": "Bloqueador / Bronceador", "puntos": 25 },
+      { "texto": "Sombrilla", "puntos": 15 },
+      { "texto": "Sandalias", "puntos": 12 },
+      { "texto": "Neverita con bebidas", "puntos": 10 },
+      { "texto": "Gafas de sol", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un niño hace cuando no quiere ir a la escuela",
+    "respuestas": [
+      { "texto": "Llorar / Berrinche", "puntos": 42 },
+      { "texto": "Hacerse el enfermo", "puntos": 28 },
+      { "texto": "Esconderse", "puntos": 15 },
+      { "texto": "Caminar despacio", "puntos": 10 },
+      { "texto": "Abrazar a mamá", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Excusas comunes para llegar tarde al trabajo",
+    "respuestas": [
+      { "texto": "Tráfico / Presa", "puntos": 45 },
+      { "texto": "No sonó la alarma", "puntos": 20 },
+      { "texto": "Se rompió el carro", "puntos": 15 },
+      { "texto": "Problemas familiares", "puntos": 10 },
+      { "texto": "Cita médica", "puntos": 7 },
+      { "texto": "Me perdí", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que siempre encuentras en una cocina latina",
+    "respuestas": [
+      { "texto": "Arrocera", "puntos": 38 },
+      { "texto": "Adobo / Sazón", "puntos": 25 },
+      { "texto": "Cafetera / Greca", "puntos": 18 },
+      { "texto": "Pilón / Mortero", "puntos": 12 },
+      { "texto": "Caldero", "puntos": 7 }
+    ]
+  },
+  {
+    "pregunta": "Nombra un animal que vive en la selva",
+    "respuestas": [
+      { "texto": "León", "puntos": 30 },
+      { "texto": "Tigre", "puntos": 25 },
+      { "texto": "Mono", "puntos": 20 },
+      { "texto": "Elefante", "puntos": 15 },
+      { "texto": "Serpiente", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Menciona algo que haces justo antes de dormir",
+    "respuestas": [
+      { "texto": "Cepillarse los dientes", "puntos": 40 },
+      { "texto": "Ver el celular", "puntos": 30 },
+      { "texto": "Ponerse la pijama", "puntos": 15 },
+      { "texto": "Apagar las luces", "puntos": 10 },
+      { "texto": "Rezar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace cuando tiene frío",
+    "respuestas": [
+      { "texto": "Ponerse un suéter / Abrigo", "puntos": 45 },
+      { "texto": "Usar una manta", "puntos": 25 },
+      { "texto": "Tomar algo caliente", "puntos": 15 },
+      { "texto": "Prender la calefacción", "puntos": 10 },
+      { "texto": "Tiritar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Menciona un sabor de helado muy popular",
+    "respuestas": [
+      { "texto": "Vainilla", "puntos": 35 },
+      { "texto": "Chocolate", "puntos": 30 },
+      { "texto": "Fresa", "puntos": 20 },
+      { "texto": "Napolitano", "puntos": 10 },
+      { "texto": "Menta con chocolate", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en una fiesta de cumpleaños",
+    "respuestas": [
+      { "texto": "Comer bizcocho / pastel", "puntos": 40 },
+      { "texto": "Cantar cumpleaños feliz", "puntos": 25 },
+      { "texto": "Bailar", "puntos": 15 },
+      { "texto": "Dar un regalo", "puntos": 12 },
+      { "texto": "Romper la piñata", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Menciona un deporte que se juega con una pelota",
+    "respuestas": [
+      { "texto": "Fútbol", "puntos": 45 },
+      { "texto": "Baloncesto", "puntos": 25 },
+      { "texto": "Béisbol", "puntos": 15 },
+      { "texto": "Tenis", "puntos": 10 },
+      { "texto": "Voleibol", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que compras en el cine",
+    "respuestas": [
+      { "texto": "Palomitas / Popcorn", "puntos": 50 },
+      { "texto": "Refresco / Soda", "puntos": 30 },
+      { "texto": "Dulces / Chocolates", "puntos": 10 },
+      { "texto": "Hot dog", "puntos": 7 },
+      { "texto": "Nachos", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer una ensalada",
+    "respuestas": [
+      { "texto": "Lechuga", "puntos": 40 },
+      { "texto": "Tomate", "puntos": 30 },
+      { "texto": "Cebolla", "puntos": 15 },
+      { "texto": "Pepino", "puntos": 10 },
+      { "texto": "Zanahoria", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Cosas que haces en el gimnasio",
+    "respuestas": [
+      { "texto": "Levantar pesas", "puntos": 40 },
+      { "texto": "Correr en la caminadora", "puntos": 30 },
+      { "texto": "Hacer abdominales", "puntos": 15 },
+      { "texto": "Sudar", "puntos": 10 },
+      { "texto": "Tomar agua", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para escribir",
+    "respuestas": [
+      { "texto": "Lápiz", "puntos": 40 },
+      { "texto": "Bolígrafo / Lapicero", "puntos": 35 },
+      { "texto": "Teclado / Computadora", "puntos": 15 },
+      { "texto": "Marcador", "puntos": 7 },
+      { "texto": "Tiza", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Menciona un superhéroe famoso",
+    "respuestas": [
+      { "texto": "Superman", "puntos": 35 },
+      { "texto": "Spider-Man", "puntos": 30 },
+      { "texto": "Batman", "puntos": 20 },
+      { "texto": "Iron Man", "puntos": 10 },
+      { "texto": "Wonder Woman", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando estás enfermo",
+    "respuestas": [
+      { "texto": "Dormir / Descansar", "puntos": 40 },
+      { "texto": "Tomar medicina", "puntos": 30 },
+      { "texto": "Ir al doctor", "puntos": 15 },
+      { "texto": "Tomar sopa", "puntos": 10 },
+      { "texto": "Quejarse", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que puede ser mascota",
+    "respuestas": [
+      { "texto": "Perro", "puntos": 45 },
+      { "texto": "Gato", "puntos": 35 },
+      { "texto": "Pájaro", "puntos": 10 },
+      { "texto": "Pez", "puntos": 7 },
+      { "texto": "Hámster", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que pones encima de una pizza",
+    "respuestas": [
+      { "texto": "Queso", "puntos": 40 },
+      { "texto": "Pepperoni", "puntos": 30 },
+      { "texto": "Jamón", "puntos": 15 },
+      { "texto": "Champiñones", "puntos": 10 },
+      { "texto": "Piña", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Cosas que haces en la mañana",
+    "respuestas": [
+      { "texto": "Despertar", "puntos": 35 },
+      { "texto": "Bañarse", "puntos": 25 },
+      { "texto": "Desayunar", "puntos": 20 },
+      { "texto": "Cepillarse los dientes", "puntos": 15 },
+      { "texto": "Tomar café", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un instrumento musical de cuerdas",
+    "respuestas": [
+      { "texto": "Guitarra", "puntos": 50 },
+      { "texto": "Violín", "puntos": 20 },
+      { "texto": "Piano", "puntos": 15 },
+      { "texto": "Violonchelo", "puntos": 10 },
+      { "texto": "Arpa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente olvida con frecuencia",
+    "respuestas": [
+      { "texto": "Las llaves", "puntos": 40 },
+      { "texto": "Nombres", "puntos": 30 },
+      { "texto": "El celular", "puntos": 15 },
+      { "texto": "La cartera", "puntos": 10 },
+      { "texto": "Cumpleaños", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Menciona un color del arcoíris",
+    "respuestas": [
+      { "texto": "Rojo", "puntos": 30 },
+      { "texto": "Azul", "puntos": 25 },
+      { "texto": "Amarillo", "puntos": 20 },
+      { "texto": "Verde", "puntos": 15 },
+      { "texto": "Violeta / Morado", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando estás feliz",
+    "respuestas": [
+      { "texto": "Sonreír", "puntos": 45 },
+      { "texto": "Reír", "puntos": 30 },
+      { "texto": "Cantar", "puntos": 15 },
+      { "texto": "Saltar", "puntos": 5 },
+      { "texto": "Bailar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para un sándwich",
+    "respuestas": [
+      { "texto": "Pan", "puntos": 40 },
+      { "texto": "Jamón", "puntos": 25 },
+      { "texto": "Queso", "puntos": 20 },
+      { "texto": "Lechuga", "puntos": 10 },
+      { "texto": "Mayonesa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para protegerte de la lluvia",
+    "respuestas": [
+      { "texto": "Paraguas / Sombrilla", "puntos": 60 },
+      { "texto": "Impermeable / Capa", "puntos": 25 },
+      { "texto": "Botas de agua", "puntos": 10 },
+      { "texto": "Capucha", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Menciona un mes del año",
+    "respuestas": [
+      { "texto": "Diciembre", "puntos": 25 },
+      { "texto": "Enero", "puntos": 20 },
+      { "texto": "Julio", "puntos": 15 },
+      { "texto": "Mayo", "puntos": 10 },
+      { "texto": "Agosto", "puntos": 30 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en la playa que no es nadar",
+    "respuestas": [
+      { "texto": "Tomar sol / Broncearse", "puntos": 40 },
+      { "texto": "Hacer castillos de arena", "puntos": 25 },
+      { "texto": "Jugar voleibol", "puntos": 15 },
+      { "texto": "Caminar", "puntos": 10 },
+      { "texto": "Comer / Picar", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un salón de clases",
+    "respuestas": [
+      { "texto": "Pupitre / Mesa", "puntos": 35 },
+      { "texto": "Pizarra / Tablero", "puntos": 30 },
+      { "texto": "Libros", "puntos": 15 },
+      { "texto": "Cuadernos", "puntos": 10 },
+      { "texto": "Tiza / Marcadores", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Menciona una fruta cítrica",
+    "respuestas": [
+      { "texto": "Limón", "puntos": 40 },
+      { "texto": "Naranja", "puntos": 35 },
+      { "texto": "Toronja", "puntos": 15 },
+      { "texto": "Mandarina", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando estás aburrido",
+    "respuestas": [
+      { "texto": "Ver televisión", "puntos": 35 },
+      { "texto": "Usar el celular", "puntos": 30 },
+      { "texto": "Dormir", "puntos": 15 },
+      { "texto": "Escuchar música", "puntos": 10 },
+      { "texto": "Comer", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un mueble que hay en la sala",
+    "respuestas": [
+      { "texto": "Sofá / Sillón", "puntos": 50 },
+      { "texto": "Televisor", "puntos": 20 },
+      { "texto": "Mesa de centro", "puntos": 15 },
+      { "texto": "Lámpara", "puntos": 10 },
+      { "texto": "Estante", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Cosas que la gente hace para perder peso",
+    "respuestas": [
+      { "texto": "Hacer ejercicio", "puntos": 45 },
+      { "texto": "Hacer dieta", "puntos": 35 },
+      { "texto": "Tomar mucha agua", "puntos": 10 },
+      { "texto": "Caminar", "puntos": 7 },
+      { "texto": "Dejar el azúcar", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Menciona un tipo de calzado",
+    "respuestas": [
+      { "texto": "Tenis / Zapatillas", "puntos": 40 },
+      { "texto": "Tacones", "puntos": 25 },
+      { "texto": "Botas", "puntos": 15 },
+      { "texto": "Sandalias", "puntos": 10 },
+      { "texto": "Mocasines", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en Navidad",
+    "respuestas": [
+      { "texto": "Cena familiar", "puntos": 40 },
+      { "texto": "Abrir regalos", "puntos": 30 },
+      { "texto": "Decorar el árbol", "puntos": 15 },
+      { "texto": "Ir a misa", "puntos": 10 },
+      { "texto": "Poner el pesebre", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el océano",
+    "respuestas": [
+      { "texto": "Tiburón", "puntos": 35 },
+      { "texto": "Ballena", "puntos": 30 },
+      { "texto": "Delfín", "puntos": 20 },
+      { "texto": "Pez", "puntos": 10 },
+      { "texto": "Pulpo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para limpiar la casa",
+    "respuestas": [
+      { "texto": "Escoba", "puntos": 40 },
+      { "texto": "Trapeador / Mopa", "puntos": 30 },
+      { "texto": "Aspiradora", "puntos": 15 },
+      { "texto": "Paño / Trapo", "puntos": 10 },
+      { "texto": "Jabón / Desinfectante", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Menciona una bebida caliente",
+    "respuestas": [
+      { "texto": "Café", "puntos": 50 },
+      { "texto": "Té", "puntos": 25 },
+      { "texto": "Chocolate caliente", "puntos": 20 },
+      { "texto": "Leche caliente", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que pides en una peluquería",
+    "respuestas": [
+      { "texto": "Corte de cabello", "puntos": 60 },
+      { "texto": "Tinte / Color", "puntos": 20 },
+      { "texto": "Lavado", "puntos": 10 },
+      { "texto": "Peinado", "puntos": 7 },
+      { "texto": "Afeitado", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para medir el tiempo",
+    "respuestas": [
+      { "texto": "Reloj de pulsera", "puntos": 45 },
+      { "texto": "Reloj de pared", "puntos": 30 },
+      { "texto": "Celular", "puntos": 15 },
+      { "texto": "Reloj de arena", "puntos": 7 },
+      { "texto": "Cronómetro", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando vas al cine",
+    "respuestas": [
+      { "texto": "Ver la película", "puntos": 60 },
+      { "texto": "Comer palomitas", "puntos": 25 },
+      { "texto": "Hacer silencio", "puntos": 10 },
+      { "texto": "Ir al baño", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un perro ladra para avisar",
+    "respuestas": [
+      { "texto": "Hay alguien en la puerta", "puntos": 45 },
+      { "texto": "Tiene hambre", "puntos": 20 },
+      { "texto": "Quiere salir", "puntos": 15 },
+      { "texto": "Vio un gato", "puntos": 12 },
+      { "texto": "Quiere jugar", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un regalo común para el Día de las Madres",
+    "respuestas": [
+      { "texto": "Flores", "puntos": 40 },
+      { "texto": "Perfume", "puntos": 25 },
+      { "texto": "Joyas", "puntos": 15 },
+      { "texto": "Ropa", "puntos": 10 },
+      { "texto": "Cena", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en una boda",
+    "respuestas": [
+      { "texto": "Bailar", "puntos": 35 },
+      { "texto": "Comer", "puntos": 30 },
+      { "texto": "Beber", "puntos": 15 },
+      { "texto": "Ver la ceremonia", "puntos": 12 },
+      { "texto": "Atrapar el ramo", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Una verdura que a los niños no les gusta",
+    "respuestas": [
+      { "texto": "Brócoli", "puntos": 50 },
+      { "texto": "Espinaca", "puntos": 20 },
+      { "texto": "Coliflor", "puntos": 15 },
+      { "texto": "Cebolla", "puntos": 10 },
+      { "texto": "Guisantes", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que llevas en tu billetera",
+    "respuestas": [
+      { "texto": "Dinero / Efectivo", "puntos": 45 },
+      { "texto": "Identificación / Cédula", "puntos": 30 },
+      { "texto": "Tarjetas de crédito", "puntos": 15 },
+      { "texto": "Fotos", "puntos": 7 },
+      { "texto": "Recibos", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un electrodoméstico que hace mucho ruido",
+    "respuestas": [
+      { "texto": "Licuadora", "puntos": 40 },
+      { "texto": "Aspiradora", "puntos": 30 },
+      { "texto": "Lavadora", "puntos": 15 },
+      { "texto": "Cortadora de grama", "puntos": 10 },
+      { "texto": "Secadora", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace en el cine además de ver la película",
+    "respuestas": [
+      { "texto": "Comer", "puntos": 50 },
+      { "texto": "Dormir", "puntos": 20 },
+      { "texto": "Hablar", "puntos": 15 },
+      { "texto": "Besarse", "puntos": 10 },
+      { "texto": "Usar el celular", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Menciona una marca de refresco famosa",
+    "respuestas": [
+      { "texto": "Coca-Cola", "puntos": 55 },
+      { "texto": "Pepsi", "puntos": 25 },
+      { "texto": "Sprite", "puntos": 10 },
+      { "texto": "Fanta", "puntos": 7 },
+      { "texto": "7-Up", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para cocinar",
+    "respuestas": [
+      { "texto": "Sartén", "puntos": 35 },
+      { "texto": "Olla", "puntos": 25 },
+      { "texto": "Cuchara", "puntos": 15 },
+      { "texto": "Cuchillo", "puntos": 15 },
+      { "texto": "Estufa", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que se derrite",
+    "respuestas": [
+      { "texto": "Hielo", "puntos": 40 },
+      { "texto": "Helado / Mantecado", "puntos": 30 },
+      { "texto": "Queso", "puntos": 15 },
+      { "texto": "Mantequilla", "puntos": 10 },
+      { "texto": "Cera", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente habla en voz baja",
+    "respuestas": [
+      { "texto": "Biblioteca", "puntos": 45 },
+      { "texto": "Cine", "puntos": 25 },
+      { "texto": "Iglesia / Templo", "puntos": 15 },
+      { "texto": "Hospital", "puntos": 10 },
+      { "texto": "Funeral", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando te pica un mosquito",
+    "respuestas": [
+      { "texto": "Rascarse", "puntos": 50 },
+      { "texto": "Ponerse alcohol", "puntos": 20 },
+      { "texto": "Echarse crema / ungüento", "puntos": 15 },
+      { "texto": "Soplarse", "puntos": 10 },
+      { "texto": "Aplaudir para matarlo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un superpoder que a la gente le gustaría tener",
+    "respuestas": [
+      { "texto": "Volar", "puntos": 40 },
+      { "texto": "Invisibilidad", "puntos": 30 },
+      { "texto": "Teletransportarse", "puntos": 15 },
+      { "texto": "Leer la mente", "puntos": 10 },
+      { "texto": "Super fuerza", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un mago saca de su sombrero",
+    "respuestas": [
+      { "texto": "Conejo", "puntos": 60 },
+      { "texto": "Pañuelos de colores", "puntos": 20 },
+      { "texto": "Paloma", "puntos": 10 },
+      { "texto": "Varita mágica", "puntos": 7 },
+      { "texto": "Cartas", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en el refrigerador y no es comida",
+    "respuestas": [
+      { "texto": "Medicina", "puntos": 35 },
+      { "texto": "Cosméticos / Cremas", "puntos": 25 },
+      { "texto": "Baterías / Pilas", "puntos": 15 },
+      { "texto": "Hielo", "puntos": 15 },
+      { "texto": "Bebidas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Una parte del cuerpo que te lavas primero",
+    "respuestas": [
+      { "texto": "Cabeza / Cabello", "puntos": 35 },
+      { "texto": "Cara", "puntos": 25 },
+      { "texto": "Manos", "puntos": 20 },
+      { "texto": "Brazos", "puntos": 10 },
+      { "texto": "Pies", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en domingo",
+    "respuestas": [
+      { "texto": "Descansar / Dormir", "puntos": 40 },
+      { "texto": "Ir a la iglesia", "puntos": 20 },
+      { "texto": "Visitara la familia", "puntos": 15 },
+      { "texto": "Comer fuera", "puntos": 15 },
+      { "texto": "Limpiar la casa", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de refresco que no sea cola",
+    "respuestas": [
+      { "texto": "Uva", "puntos": 30 },
+      { "texto": "Naranja", "puntos": 25 },
+      { "texto": "Limón", "puntos": 20 },
+      { "texto": "Fresa", "puntos": 15 },
+      { "texto": "Piña", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un médico siempre trae cargando",
+    "respuestas": [
+      { "texto": "Estetoscopio", "puntos": 55 },
+      { "texto": "Recetario", "puntos": 15 },
+      { "texto": "Lápiz / Bolígrafo", "puntos": 12 },
+      { "texto": "Termómetro", "puntos": 10 },
+      { "texto": "Bata", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer un pastel",
+    "respuestas": [
+      { "texto": "Harina", "puntos": 35 },
+      { "texto": "Huevos", "puntos": 25 },
+      { "texto": "Azúcar", "puntos": 20 },
+      { "texto": "Mantequilla", "puntos": 15 },
+      { "texto": "Leche", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando estás enojado",
+    "respuestas": [
+      { "texto": "Gritar", "puntos": 40 },
+      { "texto": "Llorar", "puntos": 25 },
+      { "texto": "Cerrar la puerta fuerte", "puntos": 15 },
+      { "texto": "Quedarse callado", "puntos": 15 },
+      { "texto": "Caminar rápido", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vuela",
+    "respuestas": [
+      { "texto": "Pájaro / Ave", "puntos": 45 },
+      { "texto": "Águila", "puntos": 20 },
+      { "texto": "Mariposa", "puntos": 15 },
+      { "texto": "Murciélago", "puntos": 10 },
+      { "texto": "Mosca", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para coser",
+    "respuestas": [
+      { "texto": "Aguja", "puntos": 45 },
+      { "texto": "Hilo", "puntos": 35 },
+      { "texto": "Dedal", "puntos": 10 },
+      { "texto": "Máquina de coser", "puntos": 7 },
+      { "texto": "Tela", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un género de música popular",
+    "respuestas": [
+      { "texto": "Salsa / Merengue", "puntos": 35 },
+      { "texto": "Reggaetón / Urbano", "puntos": 30 },
+      { "texto": "Pop", "puntos": 15 },
+      { "texto": "Rock", "puntos": 10 },
+      { "texto": "Balada", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando tienes sueño",
+    "respuestas": [
+      { "texto": "Bostezar", "puntos": 50 },
+      { "texto": "Frotarse los ojos", "puntos": 20 },
+      { "texto": "Acostarse", "puntos": 15 },
+      { "texto": "Cerrar los ojos", "puntos": 10 },
+      { "texto": "Tomar café", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de carne que se come en el almuerzo",
+    "respuestas": [
+      { "texto": "Pollo", "puntos": 45 },
+      { "texto": "Res / Carne vacuna", "puntos": 25 },
+      { "texto": "Cerdo", "puntos": 15 },
+      { "texto": "Pescado", "puntos": 10 },
+      { "texto": "Pavo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un niño odia hacer",
+    "respuestas": [
+      { "texto": "Bañarse", "puntos": 35 },
+      { "texto": "Dormir / Ir a la cama", "puntos": 25 },
+      { "texto": "Hacer la tarea", "puntos": 20 },
+      { "texto": "Comer vegetales", "puntos": 15 },
+      { "texto": "Recoger los juguetes", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que compras en una farmacia",
+    "respuestas": [
+      { "texto": "Medicamento / Pastillas", "puntos": 50 },
+      { "texto": "Champú / Jabón", "puntos": 20 },
+      { "texto": "Curitas / Banditas", "puntos": 15 },
+      { "texto": "Alcohol / Algodón", "puntos": 10 },
+      { "texto": "Golosinas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente va a bailar",
+    "respuestas": [
+      { "texto": "Discoteca / Club", "puntos": 50 },
+      { "texto": "Fiesta familiar", "puntos": 25 },
+      { "texto": "Academia de baile", "puntos": 15 },
+      { "texto": "Bar", "puntos": 7 },
+      { "texto": "Boda", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que hace ruido en la noche",
+    "respuestas": [
+      { "texto": "Grillos", "puntos": 35 },
+      { "texto": "Perros ladrando", "puntos": 25 },
+      { "texto": "Gatos", "puntos": 15 },
+      { "texto": "Viento / Ramas", "puntos": 15 },
+      { "texto": "Coches", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que tiene botones",
+    "respuestas": [
+      { "texto": "Control remoto", "puntos": 40 },
+      { "texto": "Camisa", "puntos": 30 },
+      { "texto": "Celular", "puntos": 15 },
+      { "texto": "Computadora", "puntos": 10 },
+      { "texto": "Ascensor", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que llevas en el carro por si acaso",
+    "respuestas": [
+      { "texto": "Llave de repuesto", "puntos": 35 },
+      { "texto": "Gato hidráulico", "puntos": 30 },
+      { "texto": "Botella de agua", "puntos": 15 },
+      { "texto": "Cables para batería", "puntos": 10 },
+      { "texto": "Linterna", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de sopa que te hace sentir mejor",
+    "respuestas": [
+      { "texto": "Sopa de pollo", "puntos": 60 },
+      { "texto": "Sopa de vegetales", "puntos": 15 },
+      { "texto": "Sopa de fideos", "puntos": 12 },
+      { "texto": "Sopa de lentejas", "puntos": 8 },
+      { "texto": "Crema de tomate", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que los hombres se quitan al llegar a casa",
+    "respuestas": [
+      { "texto": "Zapatos / Botas", "puntos": 45 },
+      { "texto": "Corbata", "puntos": 25 },
+      { "texto": "Camisa / Saco", "puntos": 15 },
+      { "texto": "Reloj", "puntos": 10 },
+      { "texto": "Pantalón", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un motivo para celebrar",
+    "respuestas": [
+      { "texto": "Cumpleaños", "puntos": 45 },
+      { "texto": "Boda", "puntos": 25 },
+      { "texto": "Graduación", "puntos": 15 },
+      { "texto": "Aniversario", "puntos": 10 },
+      { "texto": "Año Nuevo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para ver mejor",
+    "respuestas": [
+      { "texto": "Gafas / Lentes", "puntos": 65 },
+      { "texto": "Lentes de contacto", "puntos": 20 },
+      { "texto": "Lupa", "puntos": 10 },
+      { "texto": "Binoculares", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que es lento",
+    "respuestas": [
+      { "texto": "Tortuga", "puntos": 55 },
+      { "texto": "Caracol", "puntos": 25 },
+      { "texto": "Perezoso", "puntos": 15 },
+      { "texto": "Koala", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que asusta a la gente",
+    "respuestas": [
+      { "texto": "Fantasmas / Oscuridad", "puntos": 35 },
+      { "texto": "Arañas / Insectos", "puntos": 30 },
+      { "texto": "Serpientes", "puntos": 20 },
+      { "texto": "Payasos", "puntos": 10 },
+      { "texto": "Rayos / Truenos", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un cuarto de baño",
+    "respuestas": [
+      { "texto": "Inodoro", "puntos": 40 },
+      { "texto": "Lavamanos", "puntos": 25 },
+      { "texto": "Ducha / Bañera", "puntos": 20 },
+      { "texto": "Espejo", "puntos": 10 },
+      { "texto": "Toalla", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que te pones cuando vas a hacer ejercicio",
+    "respuestas": [
+      { "texto": "Tenis / Zapatillas", "puntos": 40 },
+      { "texto": "Pants / Leggings", "puntos": 30 },
+      { "texto": "Playera / Camiseta", "puntos": 15 },
+      { "texto": "Gorra", "puntos": 10 },
+      { "texto": "Reloj deportivo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente se toma selfies",
+    "respuestas": [
+      { "texto": "En el espejo / Baño", "puntos": 35 },
+      { "texto": "En la playa", "puntos": 25 },
+      { "texto": "En una fiesta", "puntos": 20 },
+      { "texto": "En el gimnasio", "puntos": 15 },
+      { "texto": "Frente a un monumento", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en un hot dog",
+    "respuestas": [
+      { "texto": "Salchicha", "puntos": 50 },
+      { "texto": "Pan", "puntos": 25 },
+      { "texto": "Ketchup", "puntos": 15 },
+      { "texto": "Mostaza", "puntos": 7 },
+      { "texto": "Cebolla", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un juego de mesa clásico",
+    "respuestas": [
+      { "texto": "Monopolio", "puntos": 40 },
+      { "texto": "Ludo / Parqués", "puntos": 25 },
+      { "texto": "Ajedrez", "puntos": 15 },
+      { "texto": "Dominó", "puntos": 15 },
+      { "texto": "Damas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces con las manos al bailar",
+    "respuestas": [
+      { "texto": "Aplaudir", "puntos": 35 },
+      { "texto": "Moverlas arriba", "puntos": 25 },
+      { "texto": "Ponerlas en la cintura", "puntos": 20 },
+      { "texto": "Chasquear dedos", "puntos": 15 },
+      { "texto": "Agarrar a la pareja", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de mermelada común",
+    "respuestas": [
+      { "texto": "Fresa", "puntos": 50 },
+      { "texto": "Piña", "puntos": 20 },
+      { "texto": "Mora / Frambuesa", "puntos": 15 },
+      { "texto": "Durazno / Melocotón", "puntos": 10 },
+      { "texto": "Naranja", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en la mesa de noche",
+    "respuestas": [
+      { "texto": "Lámpara", "puntos": 35 },
+      { "texto": "Celular", "puntos": 25 },
+      { "texto": "Libro", "puntos": 15 },
+      { "texto": "Vaso de agua", "puntos": 15 },
+      { "texto": "Gafas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un transporte público",
+    "respuestas": [
+      { "texto": "Autobús / Camioneta", "puntos": 50 },
+      { "texto": "Metro / Tren", "puntos": 30 },
+      { "texto": "Taxi", "puntos": 15 },
+      { "texto": "Bicicleta pública", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona busca en una pareja",
+    "respuestas": [
+      { "texto": "Sinceridad / Honestidad", "puntos": 40 },
+      { "texto": "Buen humor / Risa", "puntos": 30 },
+      { "texto": "Inteligencia", "puntos": 15 },
+      { "texto": "Atractivo físico", "puntos": 10 },
+      { "texto": "Dinero", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando estás aburrido en el trabajo",
+    "respuestas": [
+      { "texto": "Mirar el reloj", "puntos": 40 },
+      { "texto": "Usar el celular / Redes", "puntos": 30 },
+      { "texto": "Tomar café", "puntos": 15 },
+      { "texto": "Platicar", "puntos": 10 },
+      { "texto": "Dibujar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de árbol frutal",
+    "respuestas": [
+      { "texto": "Manzano", "puntos": 35 },
+      { "texto": "Naranjo", "puntos": 30 },
+      { "texto": "Limonero", "puntos": 20 },
+      { "texto": "Aguacate / Palto", "puntos": 10 },
+      { "texto": "Mango", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que hace que una casa huela bien",
+    "respuestas": [
+      { "texto": "Velas aromáticas", "puntos": 35 },
+      { "texto": "Limpieza / Desinfectante", "puntos": 25 },
+      { "texto": "Flores frescas", "puntos": 20 },
+      { "texto": "Comida recién hecha", "puntos": 15 },
+      { "texto": "Incienso", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en una granja",
+    "respuestas": [
+      { "texto": "Vaca", "puntos": 35 },
+      { "texto": "Cerdo", "puntos": 25 },
+      { "texto": "Gallina", "puntos": 20 },
+      { "texto": "Caballo", "puntos": 15 },
+      { "texto": "Oveja", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace mientras espera el autobús",
+    "respuestas": [
+      { "texto": "Usar el celular", "puntos": 60 },
+      { "texto": "Mirar hacia donde viene", "puntos": 25 },
+      { "texto": "Fumar", "puntos": 5 },
+      { "texto": "Escuchar música", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que compras en una panadería",
+    "respuestas": [
+      { "texto": "Pan", "puntos": 60 },
+      { "texto": "Bizcocho / Pastel", "puntos": 20 },
+      { "texto": "Galletas", "puntos": 10 },
+      { "texto": "Dona", "puntos": 7 },
+      { "texto": "Leche", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un componente de un desayuno tradicional",
+    "respuestas": [
+      { "texto": "Huevo", "puntos": 35 },
+      { "texto": "Pan", "puntos": 25 },
+      { "texto": "Café", "puntos": 20 },
+      { "texto": "Arepa / Tortilla", "puntos": 15 },
+      { "texto": "Fruta", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para cubrirse la cabeza",
+    "respuestas": [
+      { "texto": "Gorra", "puntos": 40 },
+      { "texto": "Sombrero", "puntos": 35 },
+      { "texto": "Capucha", "puntos": 15 },
+      { "texto": "Pañuelo", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando estás nervioso",
+    "respuestas": [
+      { "texto": "Morderse las uñas", "puntos": 45 },
+      { "texto": "Mover las piernas", "puntos": 25 },
+      { "texto": "Sudar", "puntos": 15 },
+      { "texto": "Hablar de más", "puntos": 10 },
+      { "texto": "Reírse", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un parque",
+    "respuestas": [
+      { "texto": "Bancos / Sillas", "puntos": 35 },
+      { "texto": "Árboles", "puntos": 30 },
+      { "texto": "Juegos para niños", "puntos": 20 },
+      { "texto": "Basureros", "puntos": 10 },
+      { "texto": "Flores", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces con un control remoto",
+    "respuestas": [
+      { "texto": "Cambiar canal", "puntos": 60 },
+      { "texto": "Subir volumen", "puntos": 25 },
+      { "texto": "Prender / Apagar", "puntos": 10 },
+      { "texto": "Navegar el menú", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un niño hace cuando tiene miedo",
+    "respuestas": [
+      { "texto": "Llorar", "puntos": 40 },
+      { "texto": "Llamar a sus padres", "puntos": 30 },
+      { "texto": "Esconderse bajo las cobijas", "puntos": 15 },
+      { "texto": "Prender la luz", "puntos": 10 },
+      { "texto": "Abrazar un peluche", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente usa uniforme",
+    "respuestas": [
+      { "texto": "Hospital", "puntos": 35 },
+      { "texto": "Escuela / Colegio", "puntos": 30 },
+      { "texto": "Ejército / Militar", "puntos": 15 },
+      { "texto": "Estación de policía", "puntos": 12 },
+      { "texto": "Restaurante de comida rápida", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando se va la luz",
+    "respuestas": [
+      { "texto": "Prender velas", "puntos": 45 },
+      { "texto": "Usar la linterna del celular", "puntos": 30 },
+      { "texto": "Revisar los breckers / fusibles", "puntos": 15 },
+      { "texto": "Quejarse", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente esencial para un taco",
+    "respuestas": [
+      { "texto": "Tortilla", "puntos": 45 },
+      { "texto": "Carne", "puntos": 25 },
+      { "texto": "Salsa / Chile", "puntos": 15 },
+      { "texto": "Cebolla y cilantro", "puntos": 10 },
+      { "texto": "Limón", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que siempre llevas en un viaje largo",
+    "respuestas": [
+      { "texto": "Maleta con ropa", "puntos": 40 },
+      { "texto": "Audífonos / Música", "puntos": 25 },
+      { "texto": "Almohada de cuello", "puntos": 15 },
+      { "texto": "Aperitivos / Snacks", "puntos": 12 },
+      { "texto": "Cargador de celular", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el desierto",
+    "respuestas": [
+      { "texto": "Camello", "puntos": 40 },
+      { "texto": "Escorpión / Alacrán", "puntos": 25 },
+      { "texto": "Serpiente", "puntos": 20 },
+      { "texto": "Lagartija", "puntos": 10 },
+      { "texto": "Coyote", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en un gimnasio que no es usar pesas",
+    "respuestas": [
+      { "texto": "Correr en la caminadora", "puntos": 40 },
+      { "texto": "Hacer yoga / estiramientos", "puntos": 25 },
+      { "texto": "Usar la bicicleta", "puntos": 15 },
+      { "texto": "Darse un baño", "puntos": 12 },
+      { "texto": "Mirarse al espejo", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de calzado para estar en casa",
+    "respuestas": [
+      { "texto": "Pantuflas", "puntos": 60 },
+      { "texto": "Sandalias / Chanclas", "puntos": 25 },
+      { "texto": "Calcetines / Medias", "puntos": 10 },
+      { "texto": "Descalzo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace para despertarse",
+    "respuestas": [
+      { "texto": "Tomar café", "puntos": 45 },
+      { "texto": "Lavarse la cara", "puntos": 25 },
+      { "texto": "Bañarse con agua fría", "puntos": 15 },
+      { "texto": "Estirarse", "puntos": 10 },
+      { "texto": "Poner muchas alarmas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en una oficina",
+    "respuestas": [
+      { "texto": "Computadora / Laptop", "puntos": 40 },
+      { "texto": "Escritorio", "puntos": 25 },
+      { "texto": "Silla giratoria", "puntos": 15 },
+      { "texto": "Impresora", "puntos": 12 },
+      { "texto": "Grapadora", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un bebé hace casi todo el día",
+    "respuestas": [
+      { "texto": "Dormir", "puntos": 50 },
+      { "texto": "Llorar", "puntos": 25 },
+      { "texto": "Comer / Tomar leche", "puntos": 15 },
+      { "texto": "Ensuciar el pañal", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un deporte que se juega en equipo",
+    "respuestas": [
+      { "texto": "Fútbol", "puntos": 55 },
+      { "texto": "Béisbol", "puntos": 15 },
+      { "texto": "Baloncesto", "puntos": 12 },
+      { "texto": "Voleibol", "puntos": 10 },
+      { "texto": "Fútbol americano", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en una billetera de mujer",
+    "respuestas": [
+      { "texto": "Labial / Maquillaje", "puntos": 35 },
+      { "texto": "Espejo", "puntos": 20 },
+      { "texto": "Celular", "puntos": 15 },
+      { "texto": "Peine / Cepillo", "puntos": 10 },
+      { "texto": "Dinero", "puntos": 20 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que ladra o maúlla",
+    "respuestas": [
+      { "texto": "Perro", "puntos": 60 },
+      { "texto": "Gato", "puntos": 40 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para pasar el tiempo en el tráfico",
+    "respuestas": [
+      { "texto": "Escuchar música / Radio", "puntos": 50 },
+      { "texto": "Cantar", "puntos": 20 },
+      { "texto": "Escuchar un podcast", "puntos": 15 },
+      { "texto": "Usar el celular", "puntos": 10 },
+      { "texto": "Hablar solo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para comer sopa",
+    "respuestas": [
+      { "texto": "Cuchara", "puntos": 80 },
+      { "texto": "Tazón / Plato hondo", "puntos": 15 },
+      { "texto": "Pan", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando llegas a un hotel",
+    "respuestas": [
+      { "texto": "Hacer el check-in", "puntos": 40 },
+      { "texto": "Ir a la habitación", "puntos": 25 },
+      { "texto": "Tirarse en la cama", "puntos": 15 },
+      { "texto": "Abrir la maleta", "puntos": 12 },
+      { "texto": "Ver la vista por la ventana", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el agua y en la tierra",
+    "respuestas": [
+      { "texto": "Rana / Sapo", "puntos": 40 },
+      { "texto": "Cocodrilo / Caimán", "puntos": 25 },
+      { "texto": "Tortuga", "puntos": 20 },
+      { "texto": "Hipopótamo", "puntos": 10 },
+      { "texto": "Pingüino", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para celebrar Año Nuevo",
+    "respuestas": [
+      { "texto": "Comer uvas", "puntos": 40 },
+      { "texto": "Brindar con champaña", "puntos": 25 },
+      { "texto": "Ver fuegos artificiales", "puntos": 15 },
+      { "texto": "Cena familiar", "puntos": 12 },
+      { "texto": "Usar ropa interior de colores", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un taller mecánico",
+    "respuestas": [
+      { "texto": "Llaves / Herramientas", "puntos": 40 },
+      { "texto": "Gato hidráulico", "puntos": 25 },
+      { "texto": "Aceite para motor", "puntos": 15 },
+      { "texto": "Llantas / Neumáticos", "puntos": 12 },
+      { "texto": "Motores abiertos", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando vas a un concierto",
+    "respuestas": [
+      { "texto": "Cantar", "puntos": 45 },
+      { "texto": "Gritar", "puntos": 20 },
+      { "texto": "Bailar", "puntos": 15 },
+      { "texto": "Grabar con el celular", "puntos": 15 },
+      { "texto": "Comprar mercancía", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una ensalada de frutas",
+    "respuestas": [
+      { "texto": "Banana / Guineo", "puntos": 35 },
+      { "texto": "Papaya / Lechosa", "puntos": 20 },
+      { "texto": "Piña", "puntos": 15 },
+      { "texto": "Manzana", "puntos": 15 },
+      { "texto": "Uvas", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace cuando se toma una foto grupal",
+    "respuestas": [
+      { "texto": "Sonreír", "puntos": 50 },
+      { "texto": "Decir 'Whiskey'", "puntos": 20 },
+      { "texto": "Hacer la señal de paz", "puntos": 15 },
+      { "texto": "Abrazarse", "puntos": 10 },
+      { "texto": "Acomodarse el cabello", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que compras para la playa",
+    "respuestas": [
+      { "texto": "Traje de baño", "puntos": 40 },
+      { "texto": "Flotador", "puntos": 20 },
+      { "texto": "Sombrilla", "puntos": 15 },
+      { "texto": "Neverita", "puntos": 15 },
+      { "texto": "Silla de playa", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para relajarte después del trabajo",
+    "respuestas": [
+      { "texto": "Ver televisión / Netflix", "puntos": 40 },
+      { "texto": "Darse un baño", "puntos": 25 },
+      { "texto": "Dormir", "puntos": 15 },
+      { "texto": "Escuchar música", "puntos": 10 },
+      { "texto": "Leer un libro", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en una cueva",
+    "respuestas": [
+      { "texto": "Murciélago", "puntos": 65 },
+      { "texto": "Oso", "puntos": 25 },
+      { "texto": "Araña", "puntos": 5 },
+      { "texto": "Serpiente", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un presentador de TV siempre tiene",
+    "respuestas": [
+      { "texto": "Micrófono", "puntos": 55 },
+      { "texto": "Auricular / Chicharo", "puntos": 15 },
+      { "texto": "Guion / Fichas", "puntos": 12 },
+      { "texto": "Maquillaje", "puntos": 10 },
+      { "texto": "Traje elegante", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de dulce típico",
+    "respuestas": [
+      { "texto": "Dulce de leche", "puntos": 35 },
+      { "texto": "Cocada", "puntos": 20 },
+      { "texto": "Alfajor", "puntos": 15 },
+      { "texto": "Arroz con leche", "puntos": 15 },
+      { "texto": "Churros", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para ahorrar dinero",
+    "respuestas": [
+      { "texto": "Cocinar en casa", "puntos": 40 },
+      { "texto": "Usar cupones / ofertas", "puntos": 25 },
+      { "texto": "Apagar las luces", "puntos": 15 },
+      { "texto": "Caminar en vez de taxi", "puntos": 12 },
+      { "texto": "Comprar marcas blancas", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el jardín",
+    "respuestas": [
+      { "texto": "Hormiga", "puntos": 35 },
+      { "texto": "Grillo", "puntos": 20 },
+      { "texto": "Mariposa", "puntos": 15 },
+      { "texto": "Lombriz", "puntos": 15 },
+      { "texto": "Lagartija", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en una ensalada",
+    "respuestas": [
+      { "texto": "Lechuga", "puntos": 45 },
+      { "texto": "Tomate", "puntos": 30 },
+      { "texto": "Cebolla", "puntos": 15 },
+      { "texto": "Aderezo / Aceite", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando tiene hipo",
+    "respuestas": [
+      { "texto": "Aguantar la respiración", "puntos": 45 },
+      { "texto": "Tomar un vaso de agua", "puntos": 25 },
+      { "texto": "Recibir un susto", "puntos": 15 },
+      { "texto": "Ponerse un hilo en la frente", "puntos": 10 },
+      { "texto": "Comer una cucharada de azúcar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un garaje",
+    "respuestas": [
+      { "texto": "Caja de herramientas", "puntos": 40 },
+      { "texto": "Bicicleta", "puntos": 25 },
+      { "texto": "Escoba", "puntos": 15 },
+      { "texto": "Aceite / Pintura", "puntos": 12 },
+      { "texto": "Telarañas", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que los niños dibujan siempre",
+    "respuestas": [
+      { "texto": "Una casa", "puntos": 40 },
+      { "texto": "Un sol (en la esquina)", "puntos": 25 },
+      { "texto": "Una familia / Monigotes", "puntos": 15 },
+      { "texto": "Un perro / gato", "puntos": 10 },
+      { "texto": "Un árbol", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer limonada",
+    "respuestas": [
+      { "texto": "Limón", "puntos": 60 },
+      { "texto": "Agua", "puntos": 25 },
+      { "texto": "Azúcar", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en la peluquería además de cortarte el pelo",
+    "respuestas": [
+      { "texto": "Teñirse / Pintarse el pelo", "puntos": 40 },
+      { "texto": "Lavarse la cabeza", "puntos": 25 },
+      { "texto": "Hacerse la barba", "puntos": 15 },
+      { "texto": "Afeitarse", "puntos": 10 },
+      { "texto": "Platicar / Chismear", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de chicle muy popular",
+    "respuestas": [
+      { "texto": "Menta", "puntos": 45 },
+      { "texto": "Hierbabuena", "puntos": 25 },
+      { "texto": "Fresa / Frutas", "puntos": 15 },
+      { "texto": "Canela", "puntos": 10 },
+      { "texto": "Tutti Frutti", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para arreglar una hoja de papel rota",
+    "respuestas": [
+      { "texto": "Cinta adhesiva / Teipe", "puntos": 70 },
+      { "texto": "Pegante / Goma", "puntos": 20 },
+      { "texto": "Grapas", "puntos": 7 },
+      { "texto": "Clips", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un mes en el que hace mucho calor en Latinoamérica",
+    "respuestas": [
+      { "texto": "Julio", "puntos": 30 },
+      { "texto": "Agosto", "puntos": 25 },
+      { "texto": "Abril", "puntos": 20 },
+      { "texto": "Marzo", "puntos": 15 },
+      { "texto": "Enero", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces antes de una cita importante",
+    "respuestas": [
+      { "texto": "Bañarse", "puntos": 40 },
+      { "texto": "Ponerse perfume", "puntos": 25 },
+      { "texto": "Peinarse", "puntos": 15 },
+      { "texto": "Elegir la mejor ropa", "puntos": 15 },
+      { "texto": "Revisar el aliento", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que es famoso por su pelaje",
+    "respuestas": [
+      { "texto": "Oso", "puntos": 35 },
+      { "texto": "León", "puntos": 25 },
+      { "texto": "Conejo", "puntos": 15 },
+      { "texto": "Lobo", "puntos": 15 },
+      { "texto": "Zorro", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces con el celular cuando no quieres que te molesten",
+    "respuestas": [
+      { "texto": "Ponerlo en silencio", "puntos": 40 },
+      { "texto": "Modo avión", "puntos": 30 },
+      { "texto": "Apagarlo", "puntos": 15 },
+      { "texto": "Modo no molestar", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una sopa de verduras",
+    "respuestas": [
+      { "texto": "Papa", "puntos": 35 },
+      { "texto": "Zanahoria", "puntos": 25 },
+      { "texto": "Apio", "puntos": 15 },
+      { "texto": "Calabaza / Ahuyama", "puntos": 15 },
+      { "texto": "Choclo / Elote", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para pescar",
+    "respuestas": [
+      { "texto": "Caña de pescar", "puntos": 60 },
+      { "texto": "Red / Atarraya", "puntos": 20 },
+      { "texto": "Anzuelo", "puntos": 10 },
+      { "texto": "Carnada", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en el ático o trastero",
+    "respuestas": [
+      { "texto": "Decoración de Navidad", "puntos": 40 },
+      { "texto": "Fotos viejas", "puntos": 25 },
+      { "texto": "Maletas vacías", "puntos": 15 },
+      { "texto": "Ropa de otra estación", "puntos": 12 },
+      { "texto": "Muebles rotos", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el Ártico",
+    "respuestas": [
+      { "texto": "Oso polar", "puntos": 45 },
+      { "texto": "Pingüino", "puntos": 30 },
+      { "texto": "Foca", "puntos": 15 },
+      { "texto": "Morsa", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando llega tarde a casa",
+    "respuestas": [
+      { "texto": "Caminar de puntitas", "puntos": 40 },
+      { "texto": "No prender la luz", "puntos": 25 },
+      { "texto": "Inventar una excusa", "puntos": 20 },
+      { "texto": "Pedir perdón", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para limpiar tu ropa",
+    "respuestas": [
+      { "texto": "Lavadora", "puntos": 50 },
+      { "texto": "Detergente / Jabón", "puntos": 30 },
+      { "texto": "Plancha", "puntos": 10 },
+      { "texto": "Cepillo", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una modelo siempre tiene en su bolso",
+    "respuestas": [
+      { "texto": "Maquillaje", "puntos": 40 },
+      { "texto": "Espejo", "puntos": 20 },
+      { "texto": "Agua", "puntos": 15 },
+      { "texto": "Tacones de repuesto", "puntos": 15 },
+      { "texto": "Cepillo", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de pan dulce",
+    "respuestas": [
+      { "texto": "Concha", "puntos": 40 },
+      { "texto": "Dona / Rosquilla", "puntos": 25 },
+      { "texto": "Croissant / Cuernito", "puntos": 15 },
+      { "texto": "Pan de muerto", "puntos": 10 },
+      { "texto": "Oreja", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que el viento se puede llevar",
+    "respuestas": [
+      { "texto": "Sombrero / Gorra", "puntos": 40 },
+      { "texto": "Paraguas", "puntos": 25 },
+      { "texto": "Papeles / Hojas", "puntos": 20 },
+      { "texto": "Ropa tendida", "puntos": 10 },
+      { "texto": "Globo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente hace fila",
+    "respuestas": [
+      { "texto": "Banco", "puntos": 50 },
+      { "texto": "Supermercado", "puntos": 25 },
+      { "texto": "Parada de autobús", "puntos": 15 },
+      { "texto": "Cine", "puntos": 7 },
+      { "texto": "Hospital", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en una caja de seguridad",
+    "respuestas": [
+      { "texto": "Dinero", "puntos": 45 },
+      { "texto": "Joyas", "puntos": 30 },
+      { "texto": "Documentos / Identificación", "puntos": 15 },
+      { "texto": "Escrituras de la casa", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de ejercicio cardiovascular",
+    "respuestas": [
+      { "texto": "Correr / Trote", "puntos": 45 },
+      { "texto": "Naturar", "puntos": 20 },
+      { "texto": "Ciclismo", "puntos": 15 },
+      { "texto": "Saltar la cuerda", "puntos": 12 },
+      { "texto": "Bailar", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace en el cine cuando la película es aburrida",
+    "respuestas": [
+      { "texto": "Quedarse dormido", "puntos": 50 },
+      { "texto": "Usar el celular", "puntos": 30 },
+      { "texto": "Irse del cine", "puntos": 10 },
+      { "texto": "Comer demasiado", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que encuentras en un campamento",
+    "respuestas": [
+      { "texto": "Tienda de campaña / Carpa", "puntos": 50 },
+      { "texto": "Fogata", "puntos": 25 },
+      { "texto": "Bolsa de dormir / Sleeping", "puntos": 15 },
+      { "texto": "Linterna", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer palomitas de maíz",
+    "respuestas": [
+      { "texto": "Maíz", "puntos": 70 },
+      { "texto": "Aceite / Mantequilla", "puntos": 20 },
+      { "texto": "Sal", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para matar el tiempo en el médico",
+    "respuestas": [
+      { "texto": "Ver el celular", "puntos": 45 },
+      { "texto": "Leer revistas viejas", "puntos": 25 },
+      { "texto": "Mirar a la gente", "puntos": 15 },
+      { "texto": "Caminar por el pasillo", "puntos": 10 },
+      { "texto": "Dormitar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el zoológico",
+    "respuestas": [
+      { "texto": "León", "puntos": 40 },
+      { "texto": "Elefante", "puntos": 25 },
+      { "texto": "Jirafa", "puntos": 15 },
+      { "texto": "Mono", "puntos": 10 },
+      { "texto": "Cebra", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en un sándwich de jamón",
+    "respuestas": [
+      { "texto": "Pan", "puntos": 50 },
+      { "texto": "Jamón", "puntos": 30 },
+      { "texto": "Queso", "puntos": 10 },
+      { "texto": "Mayonesa", "puntos": 5 },
+      { "texto": "Mostaza", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando te das un golpe en el dedo chiquito del pie",
+    "respuestas": [
+      { "texto": "Gritar", "puntos": 40 },
+      { "texto": "Decir una grosería", "puntos": 30 },
+      { "texto": "Saltar en un pie", "puntos": 15 },
+      { "texto": "Llorar en silencio", "puntos": 10 },
+      { "texto": "Agarrarse el pie", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en una mochila escolar",
+    "respuestas": [
+      { "texto": "Cuadernos", "puntos": 40 },
+      { "texto": "Libros", "puntos": 25 },
+      { "texto": "Cartuchera / Estuche", "puntos": 15 },
+      { "texto": "Lápices", "puntos": 12 },
+      { "texto": "Merienda", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que los adultos hacen y los niños no",
+    "respuestas": [
+      { "texto": "Trabajar", "puntos": 40 },
+      { "texto": "Pagar cuentas / impuestos", "puntos": 30 },
+      { "texto": "Conducir / Manejar", "puntos": 15 },
+      { "texto": "Cocinar", "puntos": 10 },
+      { "texto": "Votar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer un batido / smoothie",
+    "respuestas": [
+      { "texto": "Leche", "puntos": 35 },
+      { "texto": "Fruta / Banana", "puntos": 30 },
+      { "texto": "Azúcar / Miel", "puntos": 15 },
+      { "texto": "Hielo", "puntos": 15 },
+      { "texto": "Yogur", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en la playa al atardecer",
+    "respuestas": [
+      { "texto": "Ver la puesta de sol", "puntos": 50 },
+      { "texto": "Caminar por la orilla", "puntos": 25 },
+      { "texto": "Tomar fotos", "puntos": 15 },
+      { "texto": "Cenar frente al mar", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de dona famoso",
+    "respuestas": [
+      { "texto": "Chocolate", "puntos": 40 },
+      { "texto": "Glaseada", "puntos": 30 },
+      { "texto": "Fresa", "puntos": 15 },
+      { "texto": "Rellena de crema", "puntos": 10 },
+      { "texto": "Bacon", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para arreglar un juguete roto",
+    "respuestas": [
+      { "texto": "Pegante / Goma", "puntos": 60 },
+      { "texto": "Teipe / Cinta", "puntos": 25 },
+      { "texto": "Tornillos", "puntos": 10 },
+      { "texto": "Pintura", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde siempre hay mucha gente",
+    "respuestas": [
+      { "texto": "Metro / Tren", "puntos": 40 },
+      { "texto": "Centro comercial", "puntos": 25 },
+      { "texto": "Concierto", "puntos": 15 },
+      { "texto": "Manifestación", "puntos": 12 },
+      { "texto": "Estadio", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces antes de irte a dormir",
+    "respuestas": [
+      { "texto": "Cepillarse los dientes", "puntos": 40 },
+      { "texto": "Ponerse la pijama", "puntos": 25 },
+      { "texto": "Poner la alarma", "puntos": 15 },
+      { "texto": "Ver el celular", "puntos": 15 },
+      { "texto": "Revisar las puertas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que es famoso por su velocidad",
+    "respuestas": [
+      { "texto": "Guepardo / Cheetah", "puntos": 50 },
+      { "texto": "Caballo", "puntos": 20 },
+      { "texto": "León", "puntos": 15 },
+      { "texto": "Lobo", "puntos": 10 },
+      { "texto": "Galgo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para calentar comida",
+    "respuestas": [
+      { "texto": "Usar el microondas", "puntos": 60 },
+      { "texto": "Prender la estufa / fogón", "puntos": 25 },
+      { "texto": "Meter al horno", "puntos": 10 },
+      { "texto": "En baño maría", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una pizza margarita",
+    "respuestas": [
+      { "texto": "Queso mozzarella", "puntos": 40 },
+      { "texto": "Tomate", "puntos": 30 },
+      { "texto": "Albahaca", "puntos": 20 },
+      { "texto": "Masa / Pan", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para cavar un hoyo",
+    "respuestas": [
+      { "texto": "Pala", "puntos": 70 },
+      { "texto": "Pico", "puntos": 15 },
+      { "texto": "Las manos", "puntos": 10 },
+      { "texto": "Una cuchara", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas debajo de la cama",
+    "respuestas": [
+      { "texto": "Cajas con ropa", "puntos": 35 },
+      { "texto": "Zapatos", "puntos": 30 },
+      { "texto": "Maletas", "puntos": 15 },
+      { "texto": "Polvo / Pelusa", "puntos": 15 },
+      { "texto": "El monstruo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en un hormiguero",
+    "respuestas": [
+      { "texto": "Hormiga", "puntos": 90 },
+      { "texto": "Hormiga reina", "puntos": 8 },
+      { "texto": "Termita", "puntos": 2 }
+    ]
+  },
+  {
+    "pregunta": "Algo que hace una persona cuando gana la lotería",
+    "respuestas": [
+      { "texto": "Gritar / Saltar", "puntos": 40 },
+      { "texto": "Llamar a su familia", "puntos": 25 },
+      { "texto": "Renunciar al trabajo", "puntos": 15 },
+      { "texto": "Comprar una casa", "puntos": 12 },
+      { "texto": "Desmayarse", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para escribir en la computadora",
+    "respuestas": [
+      { "texto": "Teclado", "puntos": 90 },
+      { "texto": "Mouse / Ratón", "puntos": 5 },
+      { "texto": "Monitor", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una mujer siempre tiene en su cosmetiquera",
+    "respuestas": [
+      { "texto": "Labial", "puntos": 40 },
+      { "texto": "Rímel / Máscara", "puntos": 25 },
+      { "texto": "Base / Polvo", "puntos": 15 },
+      { "texto": "Delineador", "puntos": 10 },
+      { "texto": "Brocha", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de postre con chocolate",
+    "respuestas": [
+      { "texto": "Brownie", "puntos": 40 },
+      { "texto": "Pastel / Bizcocho", "puntos": 30 },
+      { "texto": "Helado", "puntos": 15 },
+      { "texto": "Galletas", "puntos": 10 },
+      { "texto": "Mousse", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que se puede romper fácilmente",
+    "respuestas": [
+      { "texto": "Vidrio / Vaso", "puntos": 45 },
+      { "texto": "Huevo", "puntos": 25 },
+      { "texto": "Papel", "puntos": 15 },
+      { "texto": "Corazón", "puntos": 10 },
+      { "texto": "Espejo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente se queda dormida por error",
+    "respuestas": [
+      { "texto": "Sofá / Frente a la TV", "puntos": 40 },
+      { "texto": "Autobús / Metro", "puntos": 30 },
+      { "texto": "Trabajo / Oficina", "puntos": 15 },
+      { "texto": "Escuela / Clase", "puntos": 10 },
+      { "texto": "Cine", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en la guantera del carro",
+    "respuestas": [
+      { "texto": "Papeles del seguro", "puntos": 45 },
+      { "texto": "Manual del carro", "puntos": 25 },
+      { "texto": "Lentes de sol", "puntos": 15 },
+      { "texto": "Servilletas", "puntos": 10 },
+      { "texto": "Linterna", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de flor famosa para regalar",
+    "respuestas": [
+      { "texto": "Rosa", "puntos": 60 },
+      { "texto": "Girasol", "puntos": 15 },
+      { "texto": "Margarita", "puntos": 10 },
+      { "texto": "Tulipán", "puntos": 10 },
+      { "texto": "Orquídea", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace cuando el internet está lento",
+    "respuestas": [
+      { "texto": "Reiniciar el módem", "puntos": 45 },
+      { "texto": "Quejarse a gritos", "puntos": 25 },
+      { "texto": "Actualizar la página mil veces", "puntos": 15 },
+      { "texto": "Usar sus datos móviles", "puntos": 10 },
+      { "texto": "Llamar a la compañía", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que encuentras en una feria",
+    "respuestas": [
+      { "texto": "Algodón de azúcar", "puntos": 40 },
+      { "texto": "Rueda de la fortuna / Chicago", "puntos": 25 },
+      { "texto": "Juegos de puntería", "puntos": 15 },
+      { "texto": "Carrusel", "puntos": 10 },
+      { "texto": "Hot dogs / Antojitos", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para un sándwich club",
+    "respuestas": [
+      { "texto": "Pollo / Pavo", "puntos": 35 },
+      { "texto": "Tocineta / Bacon", "puntos": 25 },
+      { "texto": "Lechuga y tomate", "puntos": 20 },
+      { "texto": "Tres rebanadas de pan", "puntos": 15 },
+      { "texto": "Mayonesa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que se te puede quedar atorado en los dientes",
+    "respuestas": [
+      { "texto": "Perejil / Espinaca", "puntos": 45 },
+      { "texto": "Carne", "puntos": 25 },
+      { "texto": "Maíz / Palomitas", "puntos": 15 },
+      { "texto": "Semillas de fresa", "puntos": 10 },
+      { "texto": "Pan", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el sótano o alcantarilla",
+    "respuestas": [
+      { "texto": "Rata / Ratón", "puntos": 50 },
+      { "texto": "Cucaracha", "puntos": 20 },
+      { "texto": "Araña", "puntos": 15 },
+      { "texto": "Murciélago", "puntos": 10 },
+      { "texto": "Tortugas Ninja", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando te das cuenta que no hay papel higiénico",
+    "respuestas": [
+      { "texto": "Gritar por ayuda", "puntos": 45 },
+      { "texto": "Caminar con los pantalones abajo", "puntos": 25 },
+      { "texto": "Usar el cartón del rollo", "puntos": 15 },
+      { "texto": "Usar una servilleta", "puntos": 10 },
+      { "texto": "Meterme a bañar", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Una parte del cuerpo que la gente se depila o rasura",
+    "respuestas": [
+      { "texto": "Piernas", "puntos": 40 },
+      { "texto": "Axilas", "puntos": 30 },
+      { "texto": "Cara / Barba", "puntos": 15 },
+      { "texto": "Cejas", "puntos": 10 },
+      { "texto": "Brazos", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en tu cartera y te daría pena que alguien lo viera",
+    "respuestas": [
+      { "texto": "Un condón", "puntos": 40 },
+      { "texto": "Fotos viejas / vergonzosas", "puntos": 25 },
+      { "texto": "Recibos de compras locas", "puntos": 15 },
+      { "texto": "Dientes de leche", "puntos": 10 },
+      { "texto": "Un billete falso", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente suele quedarse dormida sin querer",
+    "respuestas": [
+      { "texto": "Bús / Transporte público", "puntos": 40 },
+      { "texto": "Cine", "puntos": 25 },
+      { "texto": "Trabajo / Oficina", "puntos": 15 },
+      { "texto": "Escuela / Salón", "puntos": 10 },
+      { "texto": "Sala de espera", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para refrescarte en un día de mucho calor",
+    "respuestas": [
+      { "texto": "Tomar agua fría / Soda", "puntos": 40 },
+      { "texto": "Prender el aire / ventilador", "puntos": 30 },
+      { "texto": "Meterse a la piscina / playa", "puntos": 15 },
+      { "texto": "Comer un helado", "puntos": 10 },
+      { "texto": "Bañarse con agua fría", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que siempre se pierde en la casa",
+    "respuestas": [
+      { "texto": "Control remoto", "puntos": 40 },
+      { "texto": "Llaves", "puntos": 25 },
+      { "texto": "Celular", "puntos": 15 },
+      { "texto": "Un calcetín / media", "puntos": 15 },
+      { "texto": "Gafas / Lentes", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando está muy nerviosa",
+    "respuestas": [
+      { "texto": "Morderse las uñas", "puntos": 45 },
+      { "texto": "Tiritar / Temblar", "puntos": 20 },
+      { "texto": "Sudar", "puntos": 15 },
+      { "texto": "Hablar muy rápido", "puntos": 10 },
+      { "texto": "Reírse sin sentido", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para un batido de chocolate",
+    "respuestas": [
+      { "texto": "Leche", "puntos": 40 },
+      { "texto": "Chocolate / Cacao", "puntos": 30 },
+      { "texto": "Azúcar", "puntos": 15 },
+      { "texto": "Helado de vainilla", "puntos": 10 },
+      { "texto": "Canela", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que compras cuando vas a un partido de béisbol",
+    "respuestas": [
+      { "texto": "Hot dog", "puntos": 40 },
+      { "texto": "Cerveza", "puntos": 30 },
+      { "texto": "Palomitas / Popcorn", "puntos": 15 },
+      { "texto": "Gorra del equipo", "puntos": 10 },
+      { "texto": "Nachos", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en la Antártida",
+    "respuestas": [
+      { "texto": "Pingüino", "puntos": 60 },
+      { "texto": "Foca", "puntos": 20 },
+      { "texto": "Ballena", "puntos": 10 },
+      { "texto": "Oso polar (Engaño común)", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces cuando te das el golpe de gracia en el codo",
+    "respuestas": [
+      { "texto": "Sentir electricidad", "puntos": 40 },
+      { "texto": "Gritar", "puntos": 25 },
+      { "texto": "Agarrarse el codo", "puntos": 15 },
+      { "texto": "Decir una grosería", "puntos": 15 },
+      { "texto": "Darse un masaje", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente usa guantes",
+    "respuestas": [
+      { "texto": "Hospital / Quirófano", "puntos": 40 },
+      { "texto": "En la nieve / Frío", "puntos": 30 },
+      { "texto": "Cocina / Lavando platos", "puntos": 15 },
+      { "texto": "Gimnasio / Boxeo", "puntos": 10 },
+      { "texto": "En un crimen (Películas)", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que los niños quieren ser de grandes",
+    "respuestas": [
+      { "texto": "Policía", "puntos": 30 },
+      { "texto": "Bombero", "puntos": 25 },
+      { "texto": "Doctor / Médico", "puntos": 15 },
+      { "texto": "Astronauta", "puntos": 15 },
+      { "texto": "YouTuber / Influencer", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un joyero",
+    "respuestas": [
+      { "texto": "Anillos", "puntos": 40 },
+      { "texto": "Collares / Cadenas", "puntos": 25 },
+      { "texto": "Aretes / Pendientes", "puntos": 20 },
+      { "texto": "Pulseras", "puntos": 10 },
+      { "texto": "Relojes", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para preparar una fiesta",
+    "respuestas": [
+      { "texto": "Enviar invitaciones", "puntos": 35 },
+      { "texto": "Comprar comida y bebida", "puntos": 25 },
+      { "texto": "Decorar el lugar", "puntos": 20 },
+      { "texto": "Hacer un playlist de música", "puntos": 15 },
+      { "texto": "Limpiar la casa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una hamburguesa completa",
+    "respuestas": [
+      { "texto": "Carne", "puntos": 35 },
+      { "texto": "Queso", "puntos": 20 },
+      { "texto": "Lechuga y Tomate", "puntos": 15 },
+      { "texto": "Cebolla", "puntos": 10 },
+      { "texto": "Tocineta / Bacon", "puntos": 10 },
+      { "texto": "Pepinos", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en la despensa",
+    "respuestas": [
+      { "texto": "Arroz / Pasta", "puntos": 40 },
+      { "texto": "Enlatado", "puntos": 25 },
+      { "texto": "Aceite", "puntos": 15 },
+      { "texto": "Azúcar / Sal", "puntos": 10 },
+      { "texto": "Galletas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en un hormiguero",
+    "respuestas": [
+      { "texto": "Hormiga obrera", "puntos": 50 },
+      { "texto": "Hormiga reina", "puntos": 30 },
+      { "texto": "Hormiga soldado", "puntos": 15 },
+      { "texto": "Oso hormiguero (Cerca)", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa cuando tiene gripa",
+    "respuestas": [
+      { "texto": "Pañuelos / Kleenex", "puntos": 50 },
+      { "texto": "VapoRub", "puntos": 20 },
+      { "texto": "Té con limón y miel", "puntos": 15 },
+      { "texto": "Sopa de pollo", "puntos": 10 },
+      { "texto": "Termómetro", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en una iglesia",
+    "respuestas": [
+      { "texto": "Bancos / Sillas", "puntos": 35 },
+      { "texto": "Altar", "puntos": 25 },
+      { "texto": "Velas", "puntos": 15 },
+      { "texto": "Imágenes / Estatuas", "puntos": 15 },
+      { "texto": "Copa / Cáliz", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que hace que una persona llore",
+    "respuestas": [
+      { "texto": "Tristeza / Dolor", "puntos": 40 },
+      { "texto": "Picar cebolla", "puntos": 25 },
+      { "texto": "Felicidad / Emoción", "puntos": 15 },
+      { "texto": "Una película romántica", "puntos": 10 },
+      { "texto": "Un golpe fuerte", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de transporte que vuela",
+    "respuestas": [
+      { "texto": "Avión", "puntos": 60 },
+      { "texto": "Helicóptero", "puntos": 20 },
+      { "texto": "Globo aerostático", "puntos": 10 },
+      { "texto": "Avioneta", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace con sus fotos viejas",
+    "respuestas": [
+      { "texto": "Guardarlas en álbumes", "puntos": 40 },
+      { "texto": "Ponerlas en marcos", "puntos": 25 },
+      { "texto": "Tirarlas / Quemarlas", "puntos": 15 },
+      { "texto": "Escanearlas para el celular", "puntos": 15 },
+      { "texto": "Publicarlas (TBT)", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde siempre hay música",
+    "respuestas": [
+      { "texto": "Discoteca / Club", "puntos": 40 },
+      { "texto": "Fiesta", "puntos": 25 },
+      { "texto": "Concierto", "puntos": 15 },
+      { "texto": "Gimnasio", "puntos": 10 },
+      { "texto": "Radio", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que se puede encontrar en un bolsillo de hombre",
+    "respuestas": [
+      { "texto": "Celular", "puntos": 40 },
+      { "texto": "Cartera", "puntos": 30 },
+      { "texto": "Llaves", "puntos": 20 },
+      { "texto": "Dinero / Monedas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer ceviche",
+    "respuestas": [
+      { "texto": "Pescado", "puntos": 40 },
+      { "texto": "Limón", "puntos": 30 },
+      { "texto": "Cebolla morada", "puntos": 15 },
+      { "texto": "Cilantro", "puntos": 10 },
+      { "texto": "Chile / Ají", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que hace un vecino que es molesto",
+    "respuestas": [
+      { "texto": "Música alta / Ruido", "puntos": 45 },
+      { "texto": "Perros ladrando", "puntos": 25 },
+      { "texto": "Tirar basura", "puntos": 15 },
+      { "texto": "Estacionarse mal", "puntos": 10 },
+      { "texto": "Chismear", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en una mochila de excursión",
+    "respuestas": [
+      { "texto": "Botella de agua", "puntos": 35 },
+      { "texto": "Brújula / Mapa", "puntos": 20 },
+      { "texto": "Linterna", "puntos": 15 },
+      { "texto": "Repelente", "puntos": 15 },
+      { "texto": "Navaja / Herramienta", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en una fiesta de niños",
+    "respuestas": [
+      { "texto": "Piñata", "puntos": 40 },
+      { "texto": "Bizcocho / Pastel", "puntos": 25 },
+      { "texto": "Golosinas / Dulces", "puntos": 15 },
+      { "texto": "Globos", "puntos": 10 },
+      { "texto": "Payaso / Animador", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando tiene una pesadilla",
+    "respuestas": [
+      { "texto": "Gritar", "puntos": 40 },
+      { "texto": "Despertarse asustado", "puntos": 30 },
+      { "texto": "Sudar", "puntos": 15 },
+      { "texto": "Llorar", "puntos": 10 },
+      { "texto": "Hablar dormido", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un escritorio de estudiante",
+    "respuestas": [
+      { "texto": "Lápices / Plumas", "puntos": 40 },
+      { "texto": "Computadora / Tablet", "puntos": 30 },
+      { "texto": "Libros / Cuadernos", "puntos": 15 },
+      { "texto": "Lámpara", "puntos": 10 },
+      { "texto": "Borrador", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace para calmar los nervios",
+    "respuestas": [
+      { "texto": "Respirar profundo", "puntos": 40 },
+      { "texto": "Caminar de un lado a otro", "puntos": 25 },
+      { "texto": "Tomar un té de tila", "puntos": 15 },
+      { "texto": "Morderse los labios", "puntos": 10 },
+      { "texto": "Dibujar", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer salsa roja",
+    "respuestas": [
+      { "texto": "Tomate", "puntos": 50 },
+      { "texto": "Chile / Ají", "puntos": 25 },
+      { "texto": "Cebolla", "puntos": 15 },
+      { "texto": "Ajo", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en la oficina cuando el jefe no está",
+    "respuestas": [
+      { "texto": "Platicar con compañeros", "puntos": 40 },
+      { "texto": "Usar el celular / Redes", "puntos": 30 },
+      { "texto": "Comer algo", "puntos": 15 },
+      { "texto": "Irse temprano", "puntos": 10 },
+      { "texto": "Poner los pies en la mesa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de mermelada exótico",
+    "respuestas": [
+      { "texto": "Guayaba", "puntos": 35 },
+      { "texto": "Higo", "puntos": 25 },
+      { "texto": "Maracuyá / Parcha", "puntos": 20 },
+      { "texto": "Naranja amarga", "puntos": 15 },
+      { "texto": "Pétalos de rosa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para arreglar un cable pelado",
+    "respuestas": [
+      { "texto": "Cinta aislante / Teipe", "puntos": 80 },
+      { "texto": "Cinta adhesiva común", "puntos": 10 },
+      { "texto": "Un capuchón", "puntos": 7 },
+      { "texto": "Pegamento", "puntos": 3 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente va de luna de miel",
+    "respuestas": [
+      { "texto": "Cancún / Playa", "puntos": 40 },
+      { "texto": "París", "puntos": 30 },
+      { "texto": "Venecia", "puntos": 15 },
+      { "texto": "Crucero", "puntos": 10 },
+      { "texto": "Montaña / Cabaña", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces antes de una entrevista de trabajo",
+    "respuestas": [
+      { "texto": "Ensayar respuestas", "puntos": 35 },
+      { "texto": "Imprimir el CV / Hoja de vida", "puntos": 25 },
+      { "texto": "Elegir ropa formal", "puntos": 20 },
+      { "texto": "Investigar la empresa", "puntos": 15 },
+      { "texto": "Ponerse desodorante", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que es famoso por ser astuto",
+    "respuestas": [
+      { "texto": "Zorro", "puntos": 55 },
+      { "texto": "Delfín", "puntos": 20 },
+      { "texto": "Mono / Chimpancé", "puntos": 15 },
+      { "texto": "Gato", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces con el mando de la TV cuando no funciona",
+    "respuestas": [
+      { "texto": "Darle golpes", "puntos": 50 },
+      { "texto": "Cambiarle las pilas", "puntos": 30 },
+      { "texto": "Apretar los botones más fuerte", "puntos": 15 },
+      { "texto": "Limpiarlo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una ensalada rusa",
+    "respuestas": [
+      { "texto": "Papa", "puntos": 40 },
+      { "texto": "Zanahoria", "puntos": 25 },
+      { "texto": "Mayonesa", "puntos": 20 },
+      { "texto": "Chícharos / Arvejas", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para ver las estrellas",
+    "respuestas": [
+      { "texto": "Telescopio", "puntos": 80 },
+      { "texto": "Binoculares", "puntos": 15 },
+      { "texto": "Lentes", "puntos": 3 },
+      { "texto": "Celular (App)", "puntos": 2 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en el baúl / cajuela del carro",
+    "respuestas": [
+      { "texto": "Llanta de repuesto", "puntos": 40 },
+      { "texto": "Caja de herramientas", "puntos": 25 },
+      { "texto": "Bolsas del súper", "puntos": 15 },
+      { "texto": "Aceite / Agua", "puntos": 12 },
+      { "texto": "Kit de emergencia", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en la selva amazónica",
+    "respuestas": [
+      { "texto": "Jaguar", "puntos": 30 },
+      { "texto": "Anaconda", "puntos": 25 },
+      { "texto": "Guacamaya", "puntos": 20 },
+      { "texto": "Mono", "puntos": 15 },
+      { "texto": "Caimán", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando llega a los 100 años",
+    "respuestas": [
+      { "texto": "Fiesta grande", "puntos": 40 },
+      { "texto": "Aparecer en las noticias", "puntos": 25 },
+      { "texto": "Contar sus secretos de vida", "puntos": 20 },
+      { "texto": "Soplar 100 velas", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para mantener el jardín",
+    "respuestas": [
+      { "texto": "Tijeras de podar", "puntos": 40 },
+      { "texto": "Manguera", "puntos": 30 },
+      { "texto": "Rastrillo", "puntos": 15 },
+      { "texto": "Cortadora de césped", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una enfermera siempre tiene a mano",
+    "respuestas": [
+      { "texto": "Termómetro", "puntos": 35 },
+      { "texto": "Jeringas", "puntos": 25 },
+      { "texto": "Alcohol / Torundas", "puntos": 15 },
+      { "texto": "Anotador", "puntos": 15 },
+      { "texto": "Reloj", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de pan para el desayuno",
+    "respuestas": [
+      { "texto": "Pan tostado", "puntos": 35 },
+      { "texto": "Baguette", "puntos": 25 },
+      { "texto": "Croissant", "puntos": 20 },
+      { "texto": "Pan dulce", "puntos": 15 },
+      { "texto": "Pan integral", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que el agua fría puede hacer",
+    "respuestas": [
+      { "texto": "Despertarte", "puntos": 40 },
+      { "texto": "Quitar el calor", "puntos": 30 },
+      { "texto": "Enfriar bebidas", "puntos": 20 },
+      { "texto": "Causar escalofríos", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente se queja del precio",
+    "respuestas": [
+      { "texto": "Gasolinera", "puntos": 45 },
+      { "texto": "Supermercado", "puntos": 25 },
+      { "texto": "Restaurante", "puntos": 15 },
+      { "texto": "Hospital", "puntos": 10 },
+      { "texto": "Universidad", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en un álbum de recuerdos",
+    "respuestas": [
+      { "texto": "Fotos", "puntos": 60 },
+      { "texto": "Boletos de eventos", "puntos": 20 },
+      { "texto": "Cartas / Notas", "puntos": 15 },
+      { "texto": "Mechón de cabello", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de entrenamiento en el gimnasio",
+    "respuestas": [
+      { "texto": "Pesas", "puntos": 45 },
+      { "texto": "Cardio", "puntos": 25 },
+      { "texto": "Yoga", "puntos": 15 },
+      { "texto": "Crossfit", "puntos": 10 },
+      { "texto": "Boxeo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace con el árbol de Navidad después de fiestas",
+    "respuestas": [
+      { "texto": "Tirarlo a la basura", "puntos": 50 },
+      { "texto": "Guardarlo (Si es artificial)", "puntos": 30 },
+      { "texto": "Quitarle las luces", "puntos": 15 },
+      { "texto": "Donarlo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que encuentras en una cocina pequeña",
+    "respuestas": [
+      { "texto": "Mini refrigerador", "puntos": 40 },
+      { "texto": "Microondas", "puntos": 30 },
+      { "texto": "Tostadora", "puntos": 15 },
+      { "texto": "Licuadora", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer paletas de hielo",
+    "respuestas": [
+      { "texto": "Jugo de fruta", "puntos": 50 },
+      { "texto": "Agua", "puntos": 25 },
+      { "texto": "Azúcar", "puntos": 20 },
+      { "texto": "Palitos de madera", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un turista hace que es obvio",
+    "respuestas": [
+      { "texto": "Usar mapa / GPS", "puntos": 40 },
+      { "texto": "Tomar fotos a todo", "puntos": 30 },
+      { "texto": "Cargar una mochila grande", "puntos": 15 },
+      { "texto": "Usar sombrero / Gorra", "puntos": 10 },
+      { "texto": "Mirar hacia arriba", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un pasillo de escuela",
+    "respuestas": [
+      { "texto": "Casilleros / Lockers", "puntos": 45 },
+      { "texto": "Bebedero de agua", "puntos": 25 },
+      { "texto": "Basureros", "puntos": 15 },
+      { "texto": "Carteles / Anuncios", "puntos": 10 },
+      { "texto": "Mochilas tiradas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en una pizza de lujo",
+    "respuestas": [
+      { "texto": "Queso de calidad", "puntos": 40 },
+      { "texto": "Aceitunas", "puntos": 25 },
+      { "texto": "Champiñones frescos", "puntos": 15 },
+      { "texto": "Aceite de oliva", "puntos": 12 },
+      { "texto": "Albahaca", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando tiene mucho calor",
+    "respuestas": [
+      { "texto": "Soplarse / Abanicarse", "puntos": 40 },
+      { "texto": "Beber algo helado", "puntos": 30 },
+      { "texto": "Quitarse la ropa / Abrigo", "puntos": 15 },
+      { "texto": "Buscar sombra", "puntos": 10 },
+      { "texto": "Bañarse", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en una sala de espera de hospital",
+    "respuestas": [
+      { "texto": "Revistas", "puntos": 40 },
+      { "texto": "Televisor", "puntos": 25 },
+      { "texto": "Sillas de plástico", "puntos": 20 },
+      { "texto": "Dispensador de agua", "puntos": 10 },
+      { "texto": "Carteles de salud", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace para bajar de peso rápido",
+    "respuestas": [
+      { "texto": "Dejar de comer", "puntos": 40 },
+      { "texto": "Correr mucho", "puntos": 25 },
+      { "texto": "Tomar jugos verdes", "puntos": 15 },
+      { "texto": "Hacer dietas locas", "puntos": 10 },
+      { "texto": "Ir al sauna", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer ensalada César",
+    "respuestas": [
+      { "texto": "Lechuga romana", "puntos": 50 },
+      { "texto": "Croutons / Pan tostado", "puntos": 25 },
+      { "texto": "Queso parmesano", "puntos": 15 },
+      { "texto": "Aderezo César", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en el gimnasio cuando no hay máquinas libres",
+    "respuestas": [
+      { "texto": "Esperar sentado", "puntos": 40 },
+      { "texto": "Hacer abdominales", "puntos": 30 },
+      { "texto": "Ir a la caminadora", "puntos": 15 },
+      { "texto": "Usar mancuernas", "puntos": 10 },
+      { "texto": "Irse a casa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de helado que a casi todos les gusta",
+    "respuestas": [
+      { "texto": "Vainilla", "puntos": 45 },
+      { "texto": "Chocolate", "puntos": 35 },
+      { "texto": "Fresa", "puntos": 15 },
+      { "texto": "Dulce de leche", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para arreglar un zapato roto",
+    "respuestas": [
+      { "texto": "Pegamento fuerte / Boxer", "puntos": 70 },
+      { "texto": "Cinta adhesiva", "puntos": 15 },
+      { "texto": "Hilo y aguja (Cuero)", "puntos": 10 },
+      { "texto": "Grapas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente va a comprar ropa barata",
+    "respuestas": [
+      { "texto": "Tiendas de segunda mano", "puntos": 40 },
+      { "texto": "Mercadillos / Tianguis", "puntos": 30 },
+      { "texto": "Outlets", "puntos": 15 },
+      { "texto": "Ofertas de temporada", "puntos": 10 },
+      { "texto": "Internet", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces antes de ir de vacaciones",
+    "respuestas": [
+      { "texto": "Hacer la maleta", "puntos": 45 },
+      { "texto": "Reservar hotel", "puntos": 25 },
+      { "texto": "Comprar boletos", "puntos": 15 },
+      { "texto": "Ahorrar dinero", "puntos": 10 },
+      { "texto": "Pedir permiso en el trabajo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que es famoso por ser leal",
+    "respuestas": [
+      { "texto": "Perro", "puntos": 85 },
+      { "texto": "Elefante", "puntos": 10 },
+      { "texto": "Caballo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces con el celular cuando tiene poca batería",
+    "respuestas": [
+      { "texto": "Bajar el brillo", "puntos": 40 },
+      { "texto": "Cerrar aplicaciones", "puntos": 30 },
+      { "texto": "Poner modo ahorro", "puntos": 20 },
+      { "texto": "Dejar de usarlo", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una ensalada de papa",
+    "respuestas": [
+      { "texto": "Papa", "puntos": 50 },
+      { "texto": "Mayonesa", "puntos": 30 },
+      { "texto": "Huevo duro", "puntos": 15 },
+      { "texto": "Cebolla", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para mirar eclipses",
+    "respuestas": [
+      { "texto": "Gafas especiales", "puntos": 70 },
+      { "texto": "Cristal de soldador", "puntos": 15 },
+      { "texto": "Caja de cartón (Pinhole)", "puntos": 10 },
+      { "texto": "Radiografías (No recomendado)", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en un cajón secreto",
+    "respuestas": [
+      { "texto": "Dinero", "puntos": 45 },
+      { "texto": "Cartas de amor", "puntos": 25 },
+      { "texto": "Joyas", "puntos": 15 },
+      { "texto": "Diario", "puntos": 10 },
+      { "texto": "Dulces escondidos", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el fondo del mar",
+    "respuestas": [
+      { "texto": "Pez linterna", "puntos": 35 },
+      { "texto": "Calamar gigante", "puntos": 25 },
+      { "texto": "Pulpo", "puntos": 20 },
+      { "texto": "Estrella de mar", "puntos": 15 },
+      { "texto": "Cangrejo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando llega a casa cansado",
+    "respuestas": [
+      { "texto": "Quitarse los zapatos", "puntos": 50 },
+      { "texto": "Tirarse al sofá", "puntos": 30 },
+      { "texto": "Bañarse", "puntos": 15 },
+      { "texto": "Comer", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para arreglar tu cabello",
+    "respuestas": [
+      { "texto": "Peine", "puntos": 40 },
+      { "texto": "Cepillo", "puntos": 35 },
+      { "texto": "Secadora", "puntos": 15 },
+      { "texto": "Plancha", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una madre siempre tiene en su cartera",
+    "respuestas": [
+      { "texto": "Pañuelos / Toallitas", "puntos": 40 },
+      { "texto": "Llaves", "puntos": 20 },
+      { "texto": "Billetera", "puntos": 15 },
+      { "texto": "Maquillaje", "puntos": 15 },
+      { "texto": "Dulces para niños", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de postre con leche",
+    "respuestas": [
+      { "texto": "Flan", "puntos": 45 },
+      { "texto": "Arroz con leche", "puntos": 30 },
+      { "texto": "Gelatina", "puntos": 15 },
+      { "texto": "Natilla", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que se puede derramar en la mesa",
+    "respuestas": [
+      { "texto": "Agua / Jugo", "puntos": 50 },
+      { "texto": "Vino / Cerveza", "puntos": 25 },
+      { "texto": "Sopa", "puntos": 15 },
+      { "texto": "Café", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente lee por placer",
+    "respuestas": [
+      { "texto": "Su cama", "puntos": 50 },
+      { "texto": "Parque", "puntos": 20 },
+      { "texto": "Biblioteca", "puntos": 15 },
+      { "texto": "Cafetería", "puntos": 10 },
+      { "texto": "Baño", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en la mesita de noche",
+    "respuestas": [
+      { "texto": "Lámpara", "puntos": 40 },
+      { "texto": "Libro", "puntos": 25 },
+      { "texto": "Celular", "puntos": 20 },
+      { "texto": "Agua", "puntos": 10 },
+      { "texto": "Gafas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de flor famosa por su perfume",
+    "respuestas": [
+      { "texto": "Rosa", "puntos": 45 },
+      { "texto": "Jazmín", "puntos": 30 },
+      { "texto": "Lavanda", "puntos": 15 },
+      { "texto": "Gardenia", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace cuando se pierde en una ciudad",
+    "respuestas": [
+      { "texto": "Usar Google Maps", "puntos": 50 },
+      { "texto": "Preguntar a alguien", "puntos": 30 },
+      { "texto": "Seguir caminando", "puntos": 15 },
+      { "texto": "Tomar un taxi", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que encuentras en una cocina moderna",
+    "respuestas": [
+      { "texto": "Air Fryer / Freidora de aire", "puntos": 40 },
+      { "texto": "Cafetera cápsulas", "puntos": 30 },
+      { "texto": "Microondas", "puntos": 15 },
+      { "texto": "Lavavajillas", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer guacamole",
+    "respuestas": [
+      { "texto": "Aguacate / Palta", "puntos": 60 },
+      { "texto": "Cebolla", "puntos": 20 },
+      { "texto": "Cilantro", "puntos": 10 },
+      { "texto": "Limón", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un perro hace que es molesto",
+    "respuestas": [
+      { "texto": "Ladrar mucho", "puntos": 45 },
+      { "texto": "Morder zapatos / Muebles", "puntos": 25 },
+      { "texto": "Hacerse pipí adentro", "puntos": 15 },
+      { "texto": "Saltar encima de la gente", "puntos": 10 },
+      { "texto": "Soltar mucho pelo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un aeropuerto",
+    "respuestas": [
+      { "texto": "Maletas", "puntos": 35 },
+      { "texto": "Aviones", "puntos": 25 },
+      { "texto": "Pantallas de vuelos", "puntos": 15 },
+      { "texto": "Detector de metales", "puntos": 15 },
+      { "texto": "Carrito de equipaje", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en una oficina moderna",
+    "respuestas": [
+      { "texto": "Computadora / Laptop", "puntos": 40 },
+      { "texto": "Cafetera", "puntos": 25 },
+      { "texto": "Audífonos", "puntos": 15 },
+      { "texto": "Post-its", "puntos": 10 },
+      { "texto": "Silla ergonómica", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando tiene mucha prisa",
+    "respuestas": [
+      { "texto": "Correr", "puntos": 40 },
+      { "texto": "Mirar el reloj constantemente", "puntos": 30 },
+      { "texto": "Manejar rápido / Taxi", "puntos": 15 },
+      { "texto": "No desayunar / comer", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un personaje clásico de cuentos de hadas",
+    "respuestas": [
+      { "texto": "Cenicienta", "puntos": 35 },
+      { "texto": "Blancanieves", "puntos": 25 },
+      { "texto": "Caperucita Roja", "puntos": 20 },
+      { "texto": "Lobo feroz", "puntos": 10 },
+      { "texto": "Hada madrina", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente miente sobre su edad",
+    "respuestas": [
+      { "texto": "Quitarse años", "puntos": 60 },
+      { "texto": "Ponerse más años (Jóvenes)", "puntos": 25 },
+      { "texto": "Decir que se siente joven", "puntos": 10 },
+      { "texto": "No decirla nunca", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer un batido de fresa",
+    "respuestas": [
+      { "texto": "Fresas frescas", "puntos": 45 },
+      { "texto": "Leche", "puntos": 30 },
+      { "texto": "Azúcar / Endulzante", "puntos": 15 },
+      { "texto": "Hielo / Yogur", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en un circo",
+    "respuestas": [
+      { "texto": "Ver payasos", "puntos": 45 },
+      { "texto": "Comer algodón de azúcar", "puntos": 25 },
+      { "texto": "Ver trapecistas", "puntos": 15 },
+      { "texto": "Reírse", "puntos": 10 },
+      { "texto": "Ver malabaristas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en una sala de juegos (Arcade)",
+    "respuestas": [
+      { "texto": "Máquinas de videojuegos", "puntos": 45 },
+      { "texto": "Mesa de hockey", "puntos": 25 },
+      { "texto": "Pinball", "puntos": 15 },
+      { "texto": "Fichas / Monedas", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para arreglar una mesa que cojea",
+    "respuestas": [
+      { "texto": "Un papel doblado", "puntos": 60 },
+      { "texto": "Un cartón", "puntos": 20 },
+      { "texto": "Un trozo de madera", "puntos": 12 },
+      { "texto": "Apretar el tornillo", "puntos": 8 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente va a ver arte",
+    "respuestas": [
+      { "texto": "Museo", "puntos": 65 },
+      { "texto": "Galería de arte", "puntos": 25 },
+      { "texto": "Exposición al aire libre", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces antes de una mudanza",
+    "respuestas": [
+      { "texto": "Empacar en cajas", "puntos": 55 },
+      { "texto": "Botar lo viejo / basura", "puntos": 20 },
+      { "texto": "Contratar camión", "puntos": 15 },
+      { "texto": "Pedir ayuda a amigos", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que es famoso por su fuerza",
+    "respuestas": [
+      { "texto": "Elefante", "puntos": 40 },
+      { "texto": "Gorila", "puntos": 25 },
+      { "texto": "León", "puntos": 15 },
+      { "texto": "Toro", "puntos": 15 },
+      { "texto": "Hormiga (Proporcionalmente)", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces con el despertador cuando suena",
+    "respuestas": [
+      { "texto": "Posponer / Repetir / Snooze", "puntos": 50 },
+      { "texto": "Apagarlo", "puntos": 30 },
+      { "texto": "Tirarlo / Golpearlo", "puntos": 10 },
+      { "texto": "Levantarse de inmediato", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para un sándwich de atún",
+    "respuestas": [
+      { "texto": "Atún en lata", "puntos": 45 },
+      { "texto": "Mayonesa", "puntos": 30 },
+      { "texto": "Cebolla", "puntos": 15 },
+      { "texto": "Apio / Pepinillos", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para navegar en el mar",
+    "respuestas": [
+      { "texto": "Brújula", "puntos": 40 },
+      { "texto": "GPS / Radar", "puntos": 30 },
+      { "texto": "Mapa / Carta náutica", "puntos": 20 },
+      { "texto": "Las estrellas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en una billetera de hombre además de dinero",
+    "respuestas": [
+      { "texto": "Fotos de la familia", "puntos": 40 },
+      { "texto": "Tarjetas de crédito", "puntos": 30 },
+      { "texto": "Identificación / Cédula", "puntos": 20 },
+      { "texto": "Recibos", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en un hormiguero (Real)",
+    "respuestas": [
+      { "texto": "Hormiga", "puntos": 100 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando está aburrida en una boda",
+    "respuestas": [
+      { "texto": "Beber mucho", "puntos": 40 },
+      { "texto": "Ver el celular", "puntos": 30 },
+      { "texto": "Comer", "puntos": 15 },
+      { "texto": "Críticar a los invitados", "puntos": 10 },
+      { "texto": "Irse temprano", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para arreglar tus uñas",
+    "respuestas": [
+      { "texto": "Cortaúñas", "puntos": 45 },
+      { "texto": "Lima", "puntos": 35 },
+      { "texto": "Alicates", "puntos": 10 },
+      { "texto": "Esmalte", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una madre dice cuando estás enfermo",
+    "respuestas": [
+      { "texto": "'Tómate la sopa'", "puntos": 40 },
+      { "texto": "'Eso es por andar descalzo'", "puntos": 25 },
+      { "texto": "'¿Te duele algo más?'", "puntos": 15 },
+      { "texto": "'Ponte un suéter'", "puntos": 10 },
+      { "texto": "'Ponte VapoRub'", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de postre frío",
+    "respuestas": [
+      { "texto": "Helado", "puntos": 45 },
+      { "texto": "Gelatina", "puntos": 25 },
+      { "texto": "Flan", "puntos": 15 },
+      { "texto": "Mousse / Parfait", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que se puede incendiar en la cocina",
+    "respuestas": [
+      { "texto": "Aceite", "puntos": 45 },
+      { "texto": "Trapo / Paño", "puntos": 30 },
+      { "texto": "Comida quemada", "puntos": 15 },
+      { "texto": "Papel de cocina", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente va a escuchar silencio",
+    "respuestas": [
+      { "texto": "Biblioteca", "puntos": 45 },
+      { "texto": "Montaña / Bosque", "puntos": 35 },
+      { "texto": "Iglesia", "puntos": 15 },
+      { "texto": "Su habitación", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en el refrigerador y caduca rápido",
+    "respuestas": [
+      { "texto": "Leche", "puntos": 45 },
+      { "texto": "Yogur", "puntos": 25 },
+      { "texto": "Fruta cortada", "puntos": 15 },
+      { "texto": "Carne fresca", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de flor famosa para el jardín",
+    "respuestas": [
+      { "texto": "Rosa", "puntos": 40 },
+      { "texto": "Geranio", "puntos": 25 },
+      { "texto": "Clavel", "puntos": 15 },
+      { "texto": "Orquídea", "puntos": 15 },
+      { "texto": "Margarita", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace cuando llueve y no tiene paraguas",
+    "respuestas": [
+      { "texto": "Correr", "puntos": 50 },
+      { "texto": "Cubrirse con una bolsa / Papel", "puntos": 25 },
+      { "texto": "Esperar bajo un techo", "puntos": 15 },
+      { "texto": "Mojarse", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Something you find in a messy room",
+    "respuestas": [
+      { "texto": "Ropa tirada", "puntos": 50 },
+      { "texto": "Cajas vacías", "puntos": 20 },
+      { "texto": "Papeles", "puntos": 15 },
+      { "texto": "Platos sucios", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer una torta de chocolate",
+    "respuestas": [
+      { "texto": "Cacao / Chocolate", "puntos": 40 },
+      { "texto": "Harina", "puntos": 30 },
+      { "texto": "Huevos", "puntos": 15 },
+      { "texto": "Mantequilla", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un deporte que usa una pelota pequeña",
+    "respuestas": [
+      { "texto": "Golf", "puntos": 40 },
+      { "texto": "Tenis", "puntos": 30 },
+      { "texto": "Ping-pong / Tenis de mesa", "puntos": 20 },
+      { "texto": "Béisbol", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que encuentras en un parque de diversiones",
+    "respuestas": [
+      { "texto": "Montaña rusa", "puntos": 45 },
+      { "texto": "Juegos mecánicos", "puntos": 25 },
+      { "texto": "Puestos de comida", "puntos": 15 },
+      { "texto": "Gente gritando", "puntos": 10 },
+      { "texto": "Premios / Peluches", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando tiene hipo",
+    "respuestas": [
+      { "texto": "Aguantar la respiración", "puntos": 40 },
+      { "texto": "Beber agua al revés", "puntos": 25 },
+      { "texto": "Recibir un susto", "puntos": 15 },
+      { "texto": "Comer una cucharada de azúcar", "puntos": 15 },
+      { "texto": "Sacar la lengua", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el desierto",
+    "respuestas": [
+      { "texto": "Camello / Dromedario", "puntos": 45 },
+      { "texto": "Serpiente / Cascabel", "puntos": 25 },
+      { "texto": "Escorpión / Alacrán", "puntos": 15 },
+      { "texto": "Lagartija", "puntos": 10 },
+      { "texto": "Coyote", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente colecciona",
+    "respuestas": [
+      { "texto": "Monedas", "puntos": 35 },
+      { "texto": "Estampillas / Sellos", "puntos": 25 },
+      { "texto": "Figuras de acción", "puntos": 15 },
+      { "texto": "Tarjetas (Pokémon/Deportes)", "puntos": 15 },
+      { "texto": "Discos de vinilo", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una ensalada de frutas",
+    "respuestas": [
+      { "texto": "Banana / Guineo", "puntos": 30 },
+      { "texto": "Manzana", "puntos": 25 },
+      { "texto": "Sandía / Melón", "puntos": 20 },
+      { "texto": "Fresas", "puntos": 15 },
+      { "texto": "Uvas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que encuentras en un gimnasio de pesas",
+    "respuestas": [
+      { "texto": "Mancuernas", "puntos": 40 },
+      { "texto": "Banco de pesas", "puntos": 25 },
+      { "texto": "Barras olímpicas", "puntos": 15 },
+      { "texto": "Discos de hierro", "puntos": 15 },
+      { "texto": "Espejos", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que puede trepar árboles fácilmente",
+    "respuestas": [
+      { "texto": "Mono", "puntos": 45 },
+      { "texto": "Gato", "puntos": 25 },
+      { "texto": "Ardilla", "puntos": 15 },
+      { "texto": "Koala", "puntos": 10 },
+      { "texto": "Serpiente", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en el cobertizo de la casa",
+    "respuestas": [
+      { "texto": "Cortadora de césped", "puntos": 40 },
+      { "texto": "Bicicletas", "puntos": 25 },
+      { "texto": "Herramientas de jardín", "puntos": 20 },
+      { "texto": "Pintura vieja", "puntos": 10 },
+      { "texto": "Telarañas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de dulce que muerdes",
+    "respuestas": [
+      { "texto": "Chocolate", "puntos": 40 },
+      { "texto": "Caramelo duro", "puntos": 30 },
+      { "texto": "Gomitas", "puntos": 20 },
+      { "texto": "Paleta", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en una sala de cine",
+    "respuestas": [
+      { "texto": "Comer palomitas", "puntos": 50 },
+      { "texto": "Ver la película", "puntos": 30 },
+      { "texto": "Hacer silencio", "puntos": 10 },
+      { "texto": "Besarse", "puntos": 5 },
+      { "texto": "Dormirse", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el polo norte",
+    "respuestas": [
+      { "texto": "Oso polar", "puntos": 60 },
+      { "texto": "Zorro ártico", "puntos": 15 },
+      { "texto": "Morsa", "puntos": 15 },
+      { "texto": "Reno", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para coser un botón",
+    "respuestas": [
+      { "texto": "Aguja e hilo", "puntos": 80 },
+      { "texto": "Dedal", "puntos": 10 },
+      { "texto": "Tijeras", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de sopa reconfortante",
+    "respuestas": [
+      { "texto": "Pollo", "puntos": 60 },
+      { "texto": "Tomate", "puntos": 20 },
+      { "texto": "Cebolla", "puntos": 10 },
+      { "texto": "Lentejas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces para celebrar un cumpleaños de adulto",
+    "respuestas": [
+      { "texto": "Ir a un bar / beber", "puntos": 40 },
+      { "texto": "Cenar fuera", "puntos": 30 },
+      { "texto": "Fiesta en casa", "puntos": 20 },
+      { "texto": "Viajar", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que se camufla bien",
+    "respuestas": [
+      { "texto": "Camaleón", "puntos": 70 },
+      { "texto": "Pulpo", "puntos": 15 },
+      { "texto": "Insecto palo", "puntos": 10 },
+      { "texto": "Tigre", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando está enojada",
+    "respuestas": [
+      { "texto": "Gritar", "puntos": 40 },
+      { "texto": "Fruncir el ceño", "puntos": 25 },
+      { "texto": "Cerrar la puerta fuerte", "puntos": 15 },
+      { "texto": "Quedarse callado", "puntos": 15 },
+      { "texto": "Llorar de rabia", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de música para bailar",
+    "respuestas": [
+      { "texto": "Salsa / Merengue", "puntos": 45 },
+      { "texto": "Reggaetón", "puntos": 25 },
+      { "texto": "Pop / Disco", "puntos": 20 },
+      { "texto": "Electrónica", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en la mesita de centro de la sala",
+    "respuestas": [
+      { "texto": "Controles de TV", "puntos": 50 },
+      { "texto": "Revistas / Libros", "puntos": 20 },
+      { "texto": "Posavasos", "puntos": 15 },
+      { "texto": "Adornos / Velas", "puntos": 10 },
+      { "texto": "Cenicero", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el mar y es inteligente",
+    "respuestas": [
+      { "texto": "Delfín", "puntos": 60 },
+      { "texto": "Orca / Ballena", "puntos": 20 },
+      { "texto": "Pulpo", "puntos": 15 },
+      { "texto": "Nutria", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando se siente sola",
+    "respuestas": [
+      { "texto": "Ver televisión / Películas", "puntos": 40 },
+      { "texto": "Llamar a alguien", "puntos": 25 },
+      { "texto": "Usar redes sociales", "puntos": 15 },
+      { "texto": "Escuchar música", "puntos": 15 },
+      { "texto": "Comer", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en una cocina tradicional",
+    "respuestas": [
+      { "texto": "Sartén / Olla", "puntos": 45 },
+      { "texto": "Cuchillos", "puntos": 25 },
+      { "texto": "Licuadora", "puntos": 15 },
+      { "texto": "Cuchara de madera", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que los adolescentes aman",
+    "respuestas": [
+      { "texto": "Su celular / Internet", "puntos": 45 },
+      { "texto": "Videojuegos", "puntos": 25 },
+      { "texto": "Dormir mucho", "puntos": 15 },
+      { "texto": "Estar con amigos", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de clima extremo",
+    "respuestas": [
+      { "texto": "Huracán / Tornado", "puntos": 40 },
+      { "texto": "Tormenta de nieve", "puntos": 30 },
+      { "texto": "Ola de calor", "puntos": 20 },
+      { "texto": "Inundación", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en tu mente y no le dices a nadie",
+    "respuestas": [
+      { "texto": "Un secreto", "puntos": 50 },
+      { "texto": "Un sueño / Deseo", "puntos": 25 },
+      { "texto": "Un error del pasado", "puntos": 15 },
+      { "texto": "Tu opinión sobre alguien", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de ejercicio que haces solo",
+    "respuestas": [
+      { "texto": "Correr / Trotar", "puntos": 40 },
+      { "texto": "Nadar", "puntos": 25 },
+      { "texto": "Hacer pesas", "puntos": 20 },
+      { "texto": "Bicicleta", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un mago usa en su acto",
+    "respuestas": [
+      { "texto": "Varita", "puntos": 40 },
+      { "texto": "Sombrero de copa", "puntos": 30 },
+      { "texto": "Cartas", "puntos": 15 },
+      { "texto": "Conejo", "puntos": 10 },
+      { "texto": "Capa", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un garaje",
+    "respuestas": [
+      { "texto": "Herramientas", "puntos": 45 },
+      { "texto": "Carro / Moto", "puntos": 25 },
+      { "texto": "Cajas de trastos", "puntos": 15 },
+      { "texto": "Bicicletas", "puntos": 10 },
+      { "texto": "Llanta de repuesto", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que nunca falta en una mochila de campamento",
+    "respuestas": [
+      { "texto": "Linterna", "puntos": 35 },
+      { "texto": "Bolsa de dormir / Sleeping", "puntos": 25 },
+      { "texto": "Agua", "puntos": 20 },
+      { "texto": "Repelente", "puntos": 15 },
+      { "texto": "Navaja", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando está en una montaña rusa",
+    "respuestas": [
+      { "texto": "Gritar", "puntos": 60 },
+      { "texto": "Levantar las manos", "puntos": 25 },
+      { "texto": "Cerrar los ojos", "puntos": 10 },
+      { "texto": "Reírse", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en una granja",
+    "respuestas": [
+      { "texto": "Vaca", "puntos": 35 },
+      { "texto": "Cerdo / Porcino", "puntos": 25 },
+      { "texto": "Gallina / Gallo", "puntos": 20 },
+      { "texto": "Oveja", "puntos": 15 },
+      { "texto": "Caballo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace con el chicle usado",
+    "respuestas": [
+      { "texto": "Tirarlo a la basura", "puntos": 50 },
+      { "texto": "Pegarlo debajo de la mesa", "puntos": 30 },
+      { "texto": "Envolverlo en papel", "puntos": 15 },
+      { "texto": "Tragárselo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer una pizza hawaiana",
+    "respuestas": [
+      { "texto": "Piña", "puntos": 60 },
+      { "texto": "Jamón", "puntos": 30 },
+      { "texto": "Queso", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en una peluquería",
+    "respuestas": [
+      { "texto": "Cortarse el pelo", "puntos": 60 },
+      { "texto": "Pintarse / Teñirse", "puntos": 20 },
+      { "texto": "Lavarse el pelo", "puntos": 10 },
+      { "texto": "Peinarse", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que encuentras en un consultorio dental",
+    "respuestas": [
+      { "texto": "Torno / Taladro", "puntos": 50 },
+      { "texto": "Silla reclinable", "puntos": 25 },
+      { "texto": "Espejo pequeño", "puntos": 15 },
+      { "texto": "Cepillo / Pasta", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que usas para arreglar una hoja rota",
+    "respuestas": [
+      { "texto": "Cinta adhesiva / Teipe", "puntos": 80 },
+      { "texto": "Pegante", "puntos": 15 },
+      { "texto": "Grapas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente va a pescar",
+    "respuestas": [
+      { "texto": "Río", "puntos": 40 },
+      { "texto": "Lago", "puntos": 35 },
+      { "texto": "Mar / Playa", "puntos": 20 },
+      { "texto": "Muelle", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces antes de una cita médica",
+    "respuestas": [
+      { "texto": "Ducharse", "puntos": 35 },
+      { "texto": "Revisar la hora", "puntos": 25 },
+      { "texto": "Preparar los papeles / Seguro", "puntos": 20 },
+      { "texto": "Cepillarse los dientes (Si es al dentista)", "puntos": 20 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que es famoso por su mala fama",
+    "respuestas": [
+      { "texto": "Lobo", "puntos": 40 },
+      { "texto": "Hiena", "puntos": 25 },
+      { "texto": "Serpiente", "puntos": 20 },
+      { "texto": "Rata", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces con las sobras de comida",
+    "respuestas": [
+      { "texto": "Guardarlas en el refri", "puntos": 60 },
+      { "texto": "Comerlas al día siguiente", "puntos": 25 },
+      { "texto": "Dárselas al perro", "puntos": 10 },
+      { "texto": "Tirarlas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para una ensalada de pollo",
+    "respuestas": [
+      { "texto": "Pollo desmechado", "puntos": 50 },
+      { "texto": "Mayonesa", "puntos": 25 },
+      { "texto": "Cebolla / Apio", "puntos": 15 },
+      { "texto": "Papa", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona usa para estudiar geografía",
+    "respuestas": [
+      { "texto": "Mapa", "puntos": 50 },
+      { "texto": "Globo terráqueo", "puntos": 30 },
+      { "texto": "Google Earth / Maps", "puntos": 15 },
+      { "texto": "Libro de texto", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en una mochila de niño para el colegio",
+    "respuestas": [
+      { "texto": "Cuadernos", "puntos": 40 },
+      { "texto": "Lápices", "puntos": 30 },
+      { "texto": "Lonchera", "puntos": 20 },
+      { "texto": "Juguetes (A escondidas)", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en un hormiguero (Científico)",
+    "respuestas": [
+      { "texto": "Hormiga", "puntos": 100 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una persona hace cuando está aburrida en clase",
+    "respuestas": [
+      { "texto": "Dibujar en el cuaderno", "puntos": 45 },
+      { "texto": "Mirar por la ventana", "puntos": 25 },
+      { "texto": "Ver el celular", "puntos": 15 },
+      { "texto": "Dormitar", "puntos": 10 },
+      { "texto": "Platicar en voz baja", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un objeto que usas para arreglar tu ropa",
+    "respuestas": [
+      { "texto": "Aguja e Hilo", "puntos": 60 },
+      { "texto": "Máquina de coser", "puntos": 20 },
+      { "texto": "Tijeras", "puntos": 15 },
+      { "texto": "Botones de repuesto", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que una abuela siempre tiene en su casa",
+    "respuestas": [
+      { "texto": "Dulces / Caramelos", "puntos": 40 },
+      { "texto": "Fotos de nietos", "puntos": 30 },
+      { "texto": "Plantas / Macetas", "puntos": 15 },
+      { "texto": "Comida recién hecha", "puntos": 15 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de dulce que pegajoso",
+    "respuestas": [
+      { "texto": "Caramelo de leche / Toffee", "puntos": 45 },
+      { "texto": "Chicle", "puntos": 30 },
+      { "texto": "Gomitas", "puntos": 15 },
+      { "texto": "Algodón de azúcar", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que se puede romper en una mudanza",
+    "respuestas": [
+      { "texto": "Vasos / Platos / Espejos", "puntos": 70 },
+      { "texto": "Televisor / Pantalla", "puntos": 20 },
+      { "texto": "Muebles de madera", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un lugar donde la gente va a pensar",
+    "respuestas": [
+      { "texto": "El baño", "puntos": 40 },
+      { "texto": "Un parque", "puntos": 30 },
+      { "texto": "La orilla del mar", "puntos": 20 },
+      { "texto": "Su coche", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en el congelador y dura mucho",
+    "respuestas": [
+      { "texto": "Hielo", "puntos": 40 },
+      { "texto": "Carne", "puntos": 30 },
+      { "texto": "Helado", "puntos": 20 },
+      { "texto": "Verduras congeladas", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un tipo de flor para una boda",
+    "respuestas": [
+      { "texto": "Rosa", "puntos": 50 },
+      { "texto": "Orquídea", "puntos": 25 },
+      { "texto": "Lirio", "puntos": 15 },
+      { "texto": "Margarita", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace cuando nieva",
+    "respuestas": [
+      { "texto": "Hacer un muñeco de nieve", "puntos": 50 },
+      { "texto": "Guerra de bolas", "puntos": 25 },
+      { "texto": "Esquiar / Deslizarse", "puntos": 15 },
+      { "texto": "Quedarse adentro con café", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Something you find in a science lab",
+    "respuestas": [
+      { "texto": "Microscopio", "puntos": 45 },
+      { "texto": "Tures de ensayo / Vasos", "puntos": 30 },
+      { "texto": "Batas blancas", "puntos": 15 },
+      { "texto": "Esqueletos / Modelos", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Un ingrediente para hacer una sopa de cebolla",
+    "respuestas": [
+      { "texto": "Muchísima cebolla", "puntos": 60 },
+      { "texto": "Caldo de res", "puntos": 20 },
+      { "texto": "Pan tostado", "puntos": 10 },
+      { "texto": "Queso gratinado", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que te pones cuando vas a un partido de fútbol",
+    "respuestas": [
+      { "texto": "Camiseta del equipo", "puntos": 70 },
+      { "texto": "Gorra", "puntos": 15 },
+      { "texto": "Pintura en la cara", "puntos": 10 },
+      { "texto": "Bufanda", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que un perro hace que es molesto",
+    "respuestas": [
+      { "texto": "Ladrar mucho", "puntos": 45 },
+      { "texto": "Morder zapatos / Muebles", "puntos": 25 },
+      { "texto": "Hacerse pipí adentro", "puntos": 15 },
+      { "texto": "Saltar encima de la gente", "puntos": 10 },
+      { "texto": "Soltar mucho pelo", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un sabor de jugo muy común",
+    "respuestas": [
+      { "texto": "Naranja", "puntos": 45 },
+      { "texto": "Manzana", "puntos": 25 },
+      { "texto": "Uva", "puntos": 15 },
+      { "texto": "Piña", "puntos": 10 },
+      { "texto": "Toronja", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que encuentras en un ático oscuro",
+    "respuestas": [
+      { "texto": "Telarañas", "puntos": 40 },
+      { "texto": "Cajas viejas", "puntos": 30 },
+      { "texto": "Polvo", "puntos": 15 },
+      { "texto": "Muebles rotos", "puntos": 10 },
+      { "texto": "Fantasmas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Un animal que vive en el sótano",
+    "respuestas": [
+      { "texto": "Ratón", "puntos": 45 },
+      { "texto": "Araña", "puntos": 35 },
+      { "texto": "Grillo", "puntos": 10 },
+      { "texto": "Ciempiés", "puntos": 10 }
+    ]
+  },
+  {
+    "pregunta": "Algo que la gente hace con un billete que se encuentra en la calle",
+    "respuestas": [
+      { "texto": "Guardárselo / Metérselo al bolsillo", "puntos": 50 },
+      { "texto": "Mirar a los lados por si es de alguien", "puntos": 30 },
+      { "texto": "Pisarlo discretamente", "puntos": 15 },
+      { "texto": "Gritar de alegría", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que guardas en la guantera de un coche",
+    "respuestas": [
+      { "texto": "Manual del usuario", "puntos": 40 },
+      { "texto": "Papeles del seguro", "puntos": 30 },
+      { "texto": "Lentes de sol", "puntos": 15 },
+      { "texto": "Linterna", "puntos": 10 },
+      { "texto": "Servilletas", "puntos": 5 }
+    ]
+  },
+  {
+    "pregunta": "Algo que haces en una boda cuando el DJ pone música movida",
+    "respuestas": [
+      { "texto": "Ir a la pista a bailar", "puntos": 60 },
+      { "texto": "Hacer el ridículo con amigos", "puntos": 20 },
+      { "texto": "Aplaudir desde la mesa", "puntos": 15 },
+      { "texto": "Grabar un video", "puntos": 5 }
+    ]
+  }
+]

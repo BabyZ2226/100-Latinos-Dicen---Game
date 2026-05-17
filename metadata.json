@@ -1,0 +1,6 @@
+{
+  "name": "100 Latinos Dicen - Game",
+  "description": "Una aplicación web interactiva estilo concurso de televisión para jugar en familia o con amigos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

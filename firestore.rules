@@ -1,0 +1,77 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isMember() {
+      return isSignedIn() && request.auth.uid in existing().members;
+    }
+
+    function isValidRoom(data) {
+      return data.code is string &&
+             data.hostId is string &&
+             data.status in ['waiting', 'playing', 'finished'] &&
+             data.phase in ['faceoff', 'main'] &&
+             data.currentRound is number &&
+             data.team1Score is number &&
+             data.team2Score is number &&
+             data.roundPool is number &&
+             data.strikes is number &&
+             data.revealedIndices is list &&
+             data.updatedAt == request.time &&
+             data.turnStartedAt is timestamp &&
+             data.members is list &&
+             data.currentTeam is number &&
+             data.isStealAttempt is bool &&
+             (!('buzzerWinner' in data) || data.buzzerWinner == null || data.buzzerWinner is string) &&
+             (!('team1Draft' in data) || data.team1Draft is string) &&
+             (!('team2Draft' in data) || data.team2Draft is string);
+    }
+
+    match /rooms/{roomId} {
+      // Allow any signed in user to find a room by code or get specific room
+      allow read: if isSignedIn();
+      
+      allow create: if isSignedIn() && 
+                      isValidId(roomId) && 
+                      isValidRoom(incoming()) && 
+                      incoming().hostId == request.auth.uid &&
+                      incoming().members.size() == 1 &&
+                      incoming().members[0] == request.auth.uid;
+
+      allow update: if isSignedIn() && 
+                      isValidRoom(incoming()) && 
+                      (
+                        // Action: Join (anyone can join if they know the code)
+                        (incoming().diff(existing()).affectedKeys().hasOnly(['members', 'updatedAt']) && 
+                         request.auth.uid in incoming().members) ||
+                        
+                        // Action: Game State Update (must be a member)
+                        (isMember() && 
+                         incoming().diff(existing()).affectedKeys().hasAny(['revealedIndices', 'roundPool', 'strikes', 'team1Score', 'team2Score', 'currentRound', 'status', 'updatedAt', 'turnStartedAt', 'phase', 'buzzerWinner', 'team1Draft', 'team2Draft']))
+                      );
+
+      allow delete: if isSignedIn() && existing().hostId == request.auth.uid;
+    }
+  }
+}

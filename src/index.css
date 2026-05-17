@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-game-bg: #030712;
+  --color-game-panel: #111827;
+  --color-game-accent: #facc15;
+  --color-game-danger: #ef4444;
+  --color-game-success: #3b82f6;
+  --color-game-border: #374151;
+  --color-game-text: #f9fafb;
+}
+
+@utility shadow-glow {
+  box-shadow: 0 0 15px rgba(250, 204, 21, 0.4);
+}
+
+@utility tracking-extra-wide {
+  letter-spacing: 0.25em;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-game-bg text-game-text;
+  }
+}

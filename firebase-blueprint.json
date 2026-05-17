@@ -1,0 +1,32 @@
+{
+  "entities": {
+    "Room": {
+      "title": "Game Room",
+      "description": "Represents a multiplayer game session of 100 Latinos Dicen",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "description": "Short code to join the room" },
+        "hostId": { "type": "string", "description": "UID of the user who created the room" },
+        "status": { "type": "string", "enum": ["waiting", "playing", "finished"], "description": "Current status of the game" },
+        "currentRound": { "type": "number", "description": "Index of the current question" },
+        "team1Score": { "type": "number", "description": "Total score for Team 1" },
+        "team2Score": { "type": "number", "description": "Total score for Team 2" },
+        "roundPool": { "type": "number", "description": "Current points accumulated in the round" },
+        "strikes": { "type": "number", "description": "Current number of strikes in the round" },
+        "revealedIndices": { "type": "array", "description": "Indices of revealed answers for the current question" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp of the last update" },
+        "turnStartedAt": { "type": "string", "format": "date-time", "description": "Server timestamp of when the current turn started" },
+        "team1Draft": { "type": "string", "description": "Current typing draft for Team 1" },
+        "team2Draft": { "type": "string", "description": "Current typing draft for Team 2" },
+        "members": { "type": "array", "description": "List of active player UIDs" }
+      },
+      "required": ["code", "hostId", "status", "currentRound", "team1Score", "team2Score", "roundPool", "strikes", "revealedIndices", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/rooms/{roomId}": {
+      "schema": "Room",
+      "description": "Game rooms for multiplayer sessions"
+    }
+  }
+}
